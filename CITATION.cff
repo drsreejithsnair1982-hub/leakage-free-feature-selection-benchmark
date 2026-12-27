@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Leakage-free benchmarking of feature selection for clinical classification on seven public datasets: code and results"
+version: "1.0"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/drsreejithsnair1982-hub/leakage-free-feature-selection-benchmark"
+authors:
+  - given-names: "Murugesan"
+    family-names: "Sundaram"
+  - given-names: "Sreejith"
+    family-names: "S"
+    orcid: "https://orcid.org/0000-0001-9533-3534"
+  - given-names: "V."
+    family-names: "Keerthiga"
+  - given-names: "Tamizharasi"
+    family-names: "Arthanari"
+  - given-names: "Nirmala"
+    family-names: "Ganapathy"
+  - given-names: "Ramya"
+    family-names: "Mahesh"
