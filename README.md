@@ -55,4 +55,4 @@ Re-running a fold reproduces the stored results exactly (same seeds): a three-fo
 stored accuracies and subsets identically.
 
 ## Citation
-Add the Zenodo DOI here after deposit.
+Sundaram M, Sreejith S, Keerthiga V, Arthanari T, Ganapathy N, Mahesh R. Leakage-free benchmarking of feature selection for clinical classification on seven public datasets: code and results (v1.0). Zenodo. https://doi.org/10.5281/zenodo.25687093.
