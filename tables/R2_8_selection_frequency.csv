@@ -1,0 +1,981 @@
+dataset,selector,feature,freq
+Cleveland,NoFS,age,1.0
+Cleveland,NoFS,sex,1.0
+Cleveland,NoFS,cp,1.0
+Cleveland,NoFS,trestbps,1.0
+Cleveland,NoFS,chol,1.0
+Cleveland,NoFS,fbs,1.0
+Cleveland,NoFS,restecg,1.0
+Cleveland,NoFS,thalach,1.0
+Cleveland,NoFS,exang,1.0
+Cleveland,NoFS,oldpeak,1.0
+Cleveland,NoFS,slope,1.0
+Cleveland,NoFS,ca,1.0
+Cleveland,NoFS,thal,1.0
+Cleveland,IG,age,1.0
+Cleveland,IG,sex,0.8
+Cleveland,IG,cp,1.0
+Cleveland,IG,trestbps,0.08
+Cleveland,IG,chol,0.0
+Cleveland,IG,fbs,0.0
+Cleveland,IG,restecg,0.0
+Cleveland,IG,thalach,1.0
+Cleveland,IG,exang,1.0
+Cleveland,IG,oldpeak,1.0
+Cleveland,IG,slope,1.0
+Cleveland,IG,ca,1.0
+Cleveland,IG,thal,1.0
+Cleveland,mRMR,age,0.0
+Cleveland,mRMR,sex,0.96
+Cleveland,mRMR,cp,1.0
+Cleveland,mRMR,trestbps,0.0
+Cleveland,mRMR,chol,0.0
+Cleveland,mRMR,fbs,0.0
+Cleveland,mRMR,restecg,0.08
+Cleveland,mRMR,thalach,0.12
+Cleveland,mRMR,exang,1.0
+Cleveland,mRMR,oldpeak,0.84
+Cleveland,mRMR,slope,1.0
+Cleveland,mRMR,ca,1.0
+Cleveland,mRMR,thal,1.0
+Cleveland,L1,age,0.4
+Cleveland,L1,sex,1.0
+Cleveland,L1,cp,1.0
+Cleveland,L1,trestbps,0.8
+Cleveland,L1,chol,0.48
+Cleveland,L1,fbs,0.84
+Cleveland,L1,restecg,0.96
+Cleveland,L1,thalach,1.0
+Cleveland,L1,exang,1.0
+Cleveland,L1,oldpeak,0.8
+Cleveland,L1,slope,0.96
+Cleveland,L1,ca,1.0
+Cleveland,L1,thal,1.0
+Cleveland,RF,age,0.92
+Cleveland,RF,sex,0.0
+Cleveland,RF,cp,1.0
+Cleveland,RF,trestbps,0.36
+Cleveland,RF,chol,0.76
+Cleveland,RF,fbs,0.0
+Cleveland,RF,restecg,0.0
+Cleveland,RF,thalach,1.0
+Cleveland,RF,exang,0.08
+Cleveland,RF,oldpeak,1.0
+Cleveland,RF,slope,0.0
+Cleveland,RF,ca,1.0
+Cleveland,RF,thal,1.0
+Cleveland,SFS-SVM,age,0.16
+Cleveland,SFS-SVM,sex,0.24
+Cleveland,SFS-SVM,cp,0.68
+Cleveland,SFS-SVM,trestbps,0.12
+Cleveland,SFS-SVM,chol,0.08
+Cleveland,SFS-SVM,fbs,0.08
+Cleveland,SFS-SVM,restecg,0.12
+Cleveland,SFS-SVM,thalach,0.4
+Cleveland,SFS-SVM,exang,0.2
+Cleveland,SFS-SVM,oldpeak,0.4
+Cleveland,SFS-SVM,slope,0.2
+Cleveland,SFS-SVM,ca,0.6
+Cleveland,SFS-SVM,thal,0.68
+Cleveland,bPSO-kNN,age,0.56
+Cleveland,bPSO-kNN,sex,0.48
+Cleveland,bPSO-kNN,cp,0.76
+Cleveland,bPSO-kNN,trestbps,0.44
+Cleveland,bPSO-kNN,chol,0.32
+Cleveland,bPSO-kNN,fbs,0.32
+Cleveland,bPSO-kNN,restecg,0.24
+Cleveland,bPSO-kNN,thalach,0.36
+Cleveland,bPSO-kNN,exang,0.44
+Cleveland,bPSO-kNN,oldpeak,0.48
+Cleveland,bPSO-kNN,slope,0.28
+Cleveland,bPSO-kNN,ca,0.96
+Cleveland,bPSO-kNN,thal,0.96
+Statlog Heart,NoFS,age,1.0
+Statlog Heart,NoFS,sex,1.0
+Statlog Heart,NoFS,cp,1.0
+Statlog Heart,NoFS,trestbps,1.0
+Statlog Heart,NoFS,chol,1.0
+Statlog Heart,NoFS,fbs,1.0
+Statlog Heart,NoFS,restecg,1.0
+Statlog Heart,NoFS,thalach,1.0
+Statlog Heart,NoFS,exang,1.0
+Statlog Heart,NoFS,oldpeak,1.0
+Statlog Heart,NoFS,slope,1.0
+Statlog Heart,NoFS,ca,1.0
+Statlog Heart,NoFS,thal,1.0
+Statlog Heart,IG,age,0.96
+Statlog Heart,IG,sex,0.92
+Statlog Heart,IG,cp,1.0
+Statlog Heart,IG,trestbps,0.16
+Statlog Heart,IG,chol,0.56
+Statlog Heart,IG,fbs,0.0
+Statlog Heart,IG,restecg,0.0
+Statlog Heart,IG,thalach,1.0
+Statlog Heart,IG,exang,1.0
+Statlog Heart,IG,oldpeak,1.0
+Statlog Heart,IG,slope,1.0
+Statlog Heart,IG,ca,1.0
+Statlog Heart,IG,thal,1.0
+Statlog Heart,mRMR,age,0.0
+Statlog Heart,mRMR,sex,0.92
+Statlog Heart,mRMR,cp,1.0
+Statlog Heart,mRMR,trestbps,0.0
+Statlog Heart,mRMR,chol,0.04
+Statlog Heart,mRMR,fbs,0.0
+Statlog Heart,mRMR,restecg,0.32
+Statlog Heart,mRMR,thalach,0.36
+Statlog Heart,mRMR,exang,1.0
+Statlog Heart,mRMR,oldpeak,0.44
+Statlog Heart,mRMR,slope,0.92
+Statlog Heart,mRMR,ca,1.0
+Statlog Heart,mRMR,thal,1.0
+Statlog Heart,L1,age,0.44
+Statlog Heart,L1,sex,1.0
+Statlog Heart,L1,cp,0.96
+Statlog Heart,L1,trestbps,0.72
+Statlog Heart,L1,chol,0.64
+Statlog Heart,L1,fbs,0.92
+Statlog Heart,L1,restecg,0.96
+Statlog Heart,L1,thalach,1.0
+Statlog Heart,L1,exang,1.0
+Statlog Heart,L1,oldpeak,0.88
+Statlog Heart,L1,slope,1.0
+Statlog Heart,L1,ca,1.0
+Statlog Heart,L1,thal,1.0
+Statlog Heart,RF,age,0.92
+Statlog Heart,RF,sex,0.0
+Statlog Heart,RF,cp,1.0
+Statlog Heart,RF,trestbps,0.56
+Statlog Heart,RF,chol,0.92
+Statlog Heart,RF,fbs,0.0
+Statlog Heart,RF,restecg,0.0
+Statlog Heart,RF,thalach,1.0
+Statlog Heart,RF,exang,0.04
+Statlog Heart,RF,oldpeak,1.0
+Statlog Heart,RF,slope,0.0
+Statlog Heart,RF,ca,1.0
+Statlog Heart,RF,thal,1.0
+Statlog Heart,SFS-SVM,age,0.2
+Statlog Heart,SFS-SVM,sex,0.28
+Statlog Heart,SFS-SVM,cp,0.52
+Statlog Heart,SFS-SVM,trestbps,0.12
+Statlog Heart,SFS-SVM,chol,0.12
+Statlog Heart,SFS-SVM,fbs,0.08
+Statlog Heart,SFS-SVM,restecg,0.08
+Statlog Heart,SFS-SVM,thalach,0.32
+Statlog Heart,SFS-SVM,exang,0.32
+Statlog Heart,SFS-SVM,oldpeak,0.44
+Statlog Heart,SFS-SVM,slope,0.04
+Statlog Heart,SFS-SVM,ca,0.6
+Statlog Heart,SFS-SVM,thal,0.72
+Statlog Heart,bPSO-kNN,age,0.48
+Statlog Heart,bPSO-kNN,sex,0.44
+Statlog Heart,bPSO-kNN,cp,0.84
+Statlog Heart,bPSO-kNN,trestbps,0.52
+Statlog Heart,bPSO-kNN,chol,0.36
+Statlog Heart,bPSO-kNN,fbs,0.16
+Statlog Heart,bPSO-kNN,restecg,0.28
+Statlog Heart,bPSO-kNN,thalach,0.32
+Statlog Heart,bPSO-kNN,exang,0.24
+Statlog Heart,bPSO-kNN,oldpeak,0.48
+Statlog Heart,bPSO-kNN,slope,0.32
+Statlog Heart,bPSO-kNN,ca,1.0
+Statlog Heart,bPSO-kNN,thal,0.92
+Hepatitis,NoFS,age,1.0
+Hepatitis,NoFS,sex,1.0
+Hepatitis,NoFS,steroid,1.0
+Hepatitis,NoFS,antivirals,1.0
+Hepatitis,NoFS,fatigue,1.0
+Hepatitis,NoFS,malaise,1.0
+Hepatitis,NoFS,anorexia,1.0
+Hepatitis,NoFS,liver_big,1.0
+Hepatitis,NoFS,liver_firm,1.0
+Hepatitis,NoFS,spleen_palpable,1.0
+Hepatitis,NoFS,spiders,1.0
+Hepatitis,NoFS,ascites,1.0
+Hepatitis,NoFS,varices,1.0
+Hepatitis,NoFS,bilirubin,1.0
+Hepatitis,NoFS,alk_phosphate,1.0
+Hepatitis,NoFS,sgot,1.0
+Hepatitis,NoFS,albumin,1.0
+Hepatitis,NoFS,protime,1.0
+Hepatitis,NoFS,histology,1.0
+Hepatitis,IG,age,1.0
+Hepatitis,IG,sex,0.0
+Hepatitis,IG,steroid,0.0
+Hepatitis,IG,antivirals,0.04
+Hepatitis,IG,fatigue,1.0
+Hepatitis,IG,malaise,1.0
+Hepatitis,IG,anorexia,0.0
+Hepatitis,IG,liver_big,0.0
+Hepatitis,IG,liver_firm,0.0
+Hepatitis,IG,spleen_palpable,0.2
+Hepatitis,IG,spiders,1.0
+Hepatitis,IG,ascites,1.0
+Hepatitis,IG,varices,0.84
+Hepatitis,IG,bilirubin,1.0
+Hepatitis,IG,alk_phosphate,0.96
+Hepatitis,IG,sgot,0.56
+Hepatitis,IG,albumin,1.0
+Hepatitis,IG,protime,0.96
+Hepatitis,IG,histology,1.0
+Hepatitis,mRMR,age,0.0
+Hepatitis,mRMR,sex,0.96
+Hepatitis,mRMR,steroid,0.4
+Hepatitis,mRMR,antivirals,0.12
+Hepatitis,mRMR,fatigue,0.44
+Hepatitis,mRMR,malaise,0.8
+Hepatitis,mRMR,anorexia,0.0
+Hepatitis,mRMR,liver_big,0.36
+Hepatitis,mRMR,liver_firm,0.0
+Hepatitis,mRMR,spleen_palpable,0.72
+Hepatitis,mRMR,spiders,1.0
+Hepatitis,mRMR,ascites,1.0
+Hepatitis,mRMR,varices,0.84
+Hepatitis,mRMR,bilirubin,0.56
+Hepatitis,mRMR,alk_phosphate,0.0
+Hepatitis,mRMR,sgot,0.0
+Hepatitis,mRMR,albumin,0.96
+Hepatitis,mRMR,protime,0.84
+Hepatitis,mRMR,histology,1.0
+Hepatitis,L1,age,0.8
+Hepatitis,L1,sex,0.96
+Hepatitis,L1,steroid,0.92
+Hepatitis,L1,antivirals,0.36
+Hepatitis,L1,fatigue,0.8
+Hepatitis,L1,malaise,0.88
+Hepatitis,L1,anorexia,0.88
+Hepatitis,L1,liver_big,0.6
+Hepatitis,L1,liver_firm,0.92
+Hepatitis,L1,spleen_palpable,0.88
+Hepatitis,L1,spiders,0.96
+Hepatitis,L1,ascites,0.88
+Hepatitis,L1,varices,0.88
+Hepatitis,L1,bilirubin,0.84
+Hepatitis,L1,alk_phosphate,0.36
+Hepatitis,L1,sgot,0.16
+Hepatitis,L1,albumin,0.96
+Hepatitis,L1,protime,0.96
+Hepatitis,L1,histology,0.72
+Hepatitis,RF,age,1.0
+Hepatitis,RF,sex,0.0
+Hepatitis,RF,steroid,0.0
+Hepatitis,RF,antivirals,0.0
+Hepatitis,RF,fatigue,0.0
+Hepatitis,RF,malaise,0.08
+Hepatitis,RF,anorexia,0.0
+Hepatitis,RF,liver_big,0.0
+Hepatitis,RF,liver_firm,0.0
+Hepatitis,RF,spleen_palpable,0.0
+Hepatitis,RF,spiders,0.6
+Hepatitis,RF,ascites,0.72
+Hepatitis,RF,varices,0.16
+Hepatitis,RF,bilirubin,1.0
+Hepatitis,RF,alk_phosphate,1.0
+Hepatitis,RF,sgot,1.0
+Hepatitis,RF,albumin,1.0
+Hepatitis,RF,protime,1.0
+Hepatitis,RF,histology,0.0
+Hepatitis,SFS-SVM,age,0.24
+Hepatitis,SFS-SVM,sex,0.12
+Hepatitis,SFS-SVM,steroid,0.04
+Hepatitis,SFS-SVM,antivirals,0.0
+Hepatitis,SFS-SVM,fatigue,0.04
+Hepatitis,SFS-SVM,malaise,0.0
+Hepatitis,SFS-SVM,anorexia,0.0
+Hepatitis,SFS-SVM,liver_big,0.24
+Hepatitis,SFS-SVM,liver_firm,0.0
+Hepatitis,SFS-SVM,spleen_palpable,0.04
+Hepatitis,SFS-SVM,spiders,0.04
+Hepatitis,SFS-SVM,ascites,0.88
+Hepatitis,SFS-SVM,varices,0.12
+Hepatitis,SFS-SVM,bilirubin,0.28
+Hepatitis,SFS-SVM,alk_phosphate,0.12
+Hepatitis,SFS-SVM,sgot,0.0
+Hepatitis,SFS-SVM,albumin,0.2
+Hepatitis,SFS-SVM,protime,0.08
+Hepatitis,SFS-SVM,histology,0.04
+Hepatitis,bPSO-kNN,age,0.56
+Hepatitis,bPSO-kNN,sex,0.56
+Hepatitis,bPSO-kNN,steroid,0.4
+Hepatitis,bPSO-kNN,antivirals,0.24
+Hepatitis,bPSO-kNN,fatigue,0.6
+Hepatitis,bPSO-kNN,malaise,0.8
+Hepatitis,bPSO-kNN,anorexia,0.32
+Hepatitis,bPSO-kNN,liver_big,0.76
+Hepatitis,bPSO-kNN,liver_firm,0.36
+Hepatitis,bPSO-kNN,spleen_palpable,0.28
+Hepatitis,bPSO-kNN,spiders,0.48
+Hepatitis,bPSO-kNN,ascites,0.6
+Hepatitis,bPSO-kNN,varices,0.28
+Hepatitis,bPSO-kNN,bilirubin,0.28
+Hepatitis,bPSO-kNN,alk_phosphate,0.48
+Hepatitis,bPSO-kNN,sgot,0.36
+Hepatitis,bPSO-kNN,albumin,0.4
+Hepatitis,bPSO-kNN,protime,0.76
+Hepatitis,bPSO-kNN,histology,0.88
+HCC,NoFS,Gender,1.0
+HCC,NoFS,Symptoms,1.0
+HCC,NoFS,Alcohol,1.0
+HCC,NoFS,HBsAg,1.0
+HCC,NoFS,HBeAg,1.0
+HCC,NoFS,HBcAb,1.0
+HCC,NoFS,HCVAb,1.0
+HCC,NoFS,Cirrhosis,1.0
+HCC,NoFS,Endemic,1.0
+HCC,NoFS,Smoking,1.0
+HCC,NoFS,Diabetes,1.0
+HCC,NoFS,Obesity,1.0
+HCC,NoFS,Hemochro,1.0
+HCC,NoFS,AHT,1.0
+HCC,NoFS,CRI,1.0
+HCC,NoFS,HIV,1.0
+HCC,NoFS,NASH,1.0
+HCC,NoFS,Varices,1.0
+HCC,NoFS,Spleno,1.0
+HCC,NoFS,PHT,1.0
+HCC,NoFS,PVT,1.0
+HCC,NoFS,Metastasis,1.0
+HCC,NoFS,Hallmark,1.0
+HCC,NoFS,Age,1.0
+HCC,NoFS,Grams/day,1.0
+HCC,NoFS,Packs/year,1.0
+HCC,NoFS,PS,1.0
+HCC,NoFS,Encephalopathy,1.0
+HCC,NoFS,Ascites,1.0
+HCC,NoFS,INR,1.0
+HCC,NoFS,AFP,1.0
+HCC,NoFS,Hemoglobin,1.0
+HCC,NoFS,MCV,1.0
+HCC,NoFS,Leucocytes,1.0
+HCC,NoFS,Platelets,1.0
+HCC,NoFS,Albumin,1.0
+HCC,NoFS,Total Bil,1.0
+HCC,NoFS,ALT,1.0
+HCC,NoFS,AST,1.0
+HCC,NoFS,GGT,1.0
+HCC,NoFS,ALP,1.0
+HCC,NoFS,TP,1.0
+HCC,NoFS,Creatinine,1.0
+HCC,NoFS,Nodules,1.0
+HCC,NoFS,Major Dim,1.0
+HCC,NoFS,Dir. Bil,1.0
+HCC,NoFS,Iron,1.0
+HCC,NoFS,Sat,1.0
+HCC,NoFS,Ferritin,1.0
+HCC,IG,Gender,0.0
+HCC,IG,Symptoms,0.16
+HCC,IG,Alcohol,0.0
+HCC,IG,HBsAg,0.0
+HCC,IG,HBeAg,0.0
+HCC,IG,HBcAb,0.0
+HCC,IG,HCVAb,0.0
+HCC,IG,Cirrhosis,0.0
+HCC,IG,Endemic,0.0
+HCC,IG,Smoking,0.0
+HCC,IG,Diabetes,0.0
+HCC,IG,Obesity,0.0
+HCC,IG,Hemochro,0.0
+HCC,IG,AHT,0.0
+HCC,IG,CRI,0.0
+HCC,IG,HIV,0.0
+HCC,IG,NASH,0.0
+HCC,IG,Varices,0.0
+HCC,IG,Spleno,0.0
+HCC,IG,PHT,0.0
+HCC,IG,PVT,0.16
+HCC,IG,Metastasis,0.32
+HCC,IG,Hallmark,0.0
+HCC,IG,Age,0.6
+HCC,IG,Grams/day,0.0
+HCC,IG,Packs/year,0.04
+HCC,IG,PS,1.0
+HCC,IG,Encephalopathy,0.0
+HCC,IG,Ascites,0.56
+HCC,IG,INR,0.8
+HCC,IG,AFP,1.0
+HCC,IG,Hemoglobin,1.0
+HCC,IG,MCV,0.48
+HCC,IG,Leucocytes,0.76
+HCC,IG,Platelets,0.64
+HCC,IG,Albumin,1.0
+HCC,IG,Total Bil,0.92
+HCC,IG,ALT,0.32
+HCC,IG,AST,1.0
+HCC,IG,GGT,0.72
+HCC,IG,ALP,1.0
+HCC,IG,TP,0.16
+HCC,IG,Creatinine,0.28
+HCC,IG,Nodules,0.0
+HCC,IG,Major Dim,0.96
+HCC,IG,Dir. Bil,1.0
+HCC,IG,Iron,1.0
+HCC,IG,Sat,0.68
+HCC,IG,Ferritin,1.0
+HCC,mRMR,Gender,0.36
+HCC,mRMR,Symptoms,1.0
+HCC,mRMR,Alcohol,0.12
+HCC,mRMR,HBsAg,0.96
+HCC,mRMR,HBeAg,1.0
+HCC,mRMR,HBcAb,0.84
+HCC,mRMR,HCVAb,1.0
+HCC,mRMR,Cirrhosis,0.28
+HCC,mRMR,Endemic,1.0
+HCC,mRMR,Smoking,0.76
+HCC,mRMR,Diabetes,0.76
+HCC,mRMR,Obesity,0.96
+HCC,mRMR,Hemochro,1.0
+HCC,mRMR,AHT,0.88
+HCC,mRMR,CRI,0.88
+HCC,mRMR,HIV,1.0
+HCC,mRMR,NASH,1.0
+HCC,mRMR,Varices,0.52
+HCC,mRMR,Spleno,0.2
+HCC,mRMR,PHT,0.0
+HCC,mRMR,PVT,1.0
+HCC,mRMR,Metastasis,1.0
+HCC,mRMR,Hallmark,1.0
+HCC,mRMR,Age,0.0
+HCC,mRMR,Grams/day,0.0
+HCC,mRMR,Packs/year,0.24
+HCC,mRMR,PS,1.0
+HCC,mRMR,Encephalopathy,0.2
+HCC,mRMR,Ascites,1.0
+HCC,mRMR,INR,0.0
+HCC,mRMR,AFP,1.0
+HCC,mRMR,Hemoglobin,0.44
+HCC,mRMR,MCV,0.0
+HCC,mRMR,Leucocytes,0.0
+HCC,mRMR,Platelets,0.0
+HCC,mRMR,Albumin,0.64
+HCC,mRMR,Total Bil,0.0
+HCC,mRMR,ALT,0.0
+HCC,mRMR,AST,0.04
+HCC,mRMR,GGT,0.0
+HCC,mRMR,ALP,0.76
+HCC,mRMR,TP,0.0
+HCC,mRMR,Creatinine,0.0
+HCC,mRMR,Nodules,0.0
+HCC,mRMR,Major Dim,0.04
+HCC,mRMR,Dir. Bil,0.4
+HCC,mRMR,Iron,0.76
+HCC,mRMR,Sat,0.16
+HCC,mRMR,Ferritin,0.8
+HCC,L1,Gender,0.56
+HCC,L1,Symptoms,0.96
+HCC,L1,Alcohol,0.56
+HCC,L1,HBsAg,0.76
+HCC,L1,HBeAg,0.0
+HCC,L1,HBcAb,0.56
+HCC,L1,HCVAb,0.96
+HCC,L1,Cirrhosis,0.84
+HCC,L1,Endemic,0.8
+HCC,L1,Smoking,0.84
+HCC,L1,Diabetes,1.0
+HCC,L1,Obesity,0.68
+HCC,L1,Hemochro,0.24
+HCC,L1,AHT,1.0
+HCC,L1,CRI,0.8
+HCC,L1,HIV,0.56
+HCC,L1,NASH,0.84
+HCC,L1,Varices,0.64
+HCC,L1,Spleno,0.64
+HCC,L1,PHT,0.96
+HCC,L1,PVT,1.0
+HCC,L1,Metastasis,0.92
+HCC,L1,Hallmark,0.72
+HCC,L1,Age,0.8
+HCC,L1,Grams/day,0.4
+HCC,L1,Packs/year,0.68
+HCC,L1,PS,1.0
+HCC,L1,Encephalopathy,0.24
+HCC,L1,Ascites,1.0
+HCC,L1,INR,0.64
+HCC,L1,AFP,0.4
+HCC,L1,Hemoglobin,0.88
+HCC,L1,MCV,0.6
+HCC,L1,Leucocytes,0.76
+HCC,L1,Platelets,0.48
+HCC,L1,Albumin,0.8
+HCC,L1,Total Bil,0.68
+HCC,L1,ALT,0.64
+HCC,L1,AST,0.88
+HCC,L1,GGT,0.32
+HCC,L1,ALP,1.0
+HCC,L1,TP,0.56
+HCC,L1,Creatinine,0.44
+HCC,L1,Nodules,0.52
+HCC,L1,Major Dim,0.92
+HCC,L1,Dir. Bil,0.08
+HCC,L1,Iron,0.92
+HCC,L1,Sat,0.16
+HCC,L1,Ferritin,1.0
+HCC,RF,Gender,0.0
+HCC,RF,Symptoms,0.0
+HCC,RF,Alcohol,0.0
+HCC,RF,HBsAg,0.0
+HCC,RF,HBeAg,0.0
+HCC,RF,HBcAb,0.0
+HCC,RF,HCVAb,0.0
+HCC,RF,Cirrhosis,0.0
+HCC,RF,Endemic,0.0
+HCC,RF,Smoking,0.0
+HCC,RF,Diabetes,0.0
+HCC,RF,Obesity,0.0
+HCC,RF,Hemochro,0.0
+HCC,RF,AHT,0.0
+HCC,RF,CRI,0.0
+HCC,RF,HIV,0.0
+HCC,RF,NASH,0.0
+HCC,RF,Varices,0.0
+HCC,RF,Spleno,0.0
+HCC,RF,PHT,0.0
+HCC,RF,PVT,0.0
+HCC,RF,Metastasis,0.16
+HCC,RF,Hallmark,0.0
+HCC,RF,Age,1.0
+HCC,RF,Grams/day,0.0
+HCC,RF,Packs/year,0.2
+HCC,RF,PS,1.0
+HCC,RF,Encephalopathy,0.0
+HCC,RF,Ascites,0.16
+HCC,RF,INR,1.0
+HCC,RF,AFP,1.0
+HCC,RF,Hemoglobin,1.0
+HCC,RF,MCV,1.0
+HCC,RF,Leucocytes,1.0
+HCC,RF,Platelets,1.0
+HCC,RF,Albumin,1.0
+HCC,RF,Total Bil,1.0
+HCC,RF,ALT,0.92
+HCC,RF,AST,1.0
+HCC,RF,GGT,1.0
+HCC,RF,ALP,1.0
+HCC,RF,TP,0.96
+HCC,RF,Creatinine,1.0
+HCC,RF,Nodules,0.0
+HCC,RF,Major Dim,1.0
+HCC,RF,Dir. Bil,0.84
+HCC,RF,Iron,1.0
+HCC,RF,Sat,0.68
+HCC,RF,Ferritin,1.0
+HCC,SFS-SVM,Gender,0.04
+HCC,SFS-SVM,Symptoms,0.0
+HCC,SFS-SVM,Alcohol,0.0
+HCC,SFS-SVM,HBsAg,0.0
+HCC,SFS-SVM,HBeAg,0.08
+HCC,SFS-SVM,HBcAb,0.0
+HCC,SFS-SVM,HCVAb,0.0
+HCC,SFS-SVM,Cirrhosis,0.0
+HCC,SFS-SVM,Endemic,0.12
+HCC,SFS-SVM,Smoking,0.08
+HCC,SFS-SVM,Diabetes,0.0
+HCC,SFS-SVM,Obesity,0.0
+HCC,SFS-SVM,Hemochro,0.12
+HCC,SFS-SVM,AHT,0.0
+HCC,SFS-SVM,CRI,0.0
+HCC,SFS-SVM,HIV,0.04
+HCC,SFS-SVM,NASH,0.08
+HCC,SFS-SVM,Varices,0.0
+HCC,SFS-SVM,Spleno,0.0
+HCC,SFS-SVM,PHT,0.0
+HCC,SFS-SVM,PVT,0.08
+HCC,SFS-SVM,Metastasis,0.2
+HCC,SFS-SVM,Hallmark,0.0
+HCC,SFS-SVM,Age,0.04
+HCC,SFS-SVM,Grams/day,0.04
+HCC,SFS-SVM,Packs/year,0.28
+HCC,SFS-SVM,PS,0.32
+HCC,SFS-SVM,Encephalopathy,0.0
+HCC,SFS-SVM,Ascites,0.08
+HCC,SFS-SVM,INR,0.28
+HCC,SFS-SVM,AFP,0.16
+HCC,SFS-SVM,Hemoglobin,0.12
+HCC,SFS-SVM,MCV,0.08
+HCC,SFS-SVM,Leucocytes,0.0
+HCC,SFS-SVM,Platelets,0.08
+HCC,SFS-SVM,Albumin,0.0
+HCC,SFS-SVM,Total Bil,0.16
+HCC,SFS-SVM,ALT,0.04
+HCC,SFS-SVM,AST,0.16
+HCC,SFS-SVM,GGT,0.08
+HCC,SFS-SVM,ALP,0.52
+HCC,SFS-SVM,TP,0.08
+HCC,SFS-SVM,Creatinine,0.16
+HCC,SFS-SVM,Nodules,0.04
+HCC,SFS-SVM,Major Dim,0.04
+HCC,SFS-SVM,Dir. Bil,0.08
+HCC,SFS-SVM,Iron,0.36
+HCC,SFS-SVM,Sat,0.2
+HCC,SFS-SVM,Ferritin,0.68
+HCC,bPSO-kNN,Gender,0.4
+HCC,bPSO-kNN,Symptoms,0.88
+HCC,bPSO-kNN,Alcohol,0.4
+HCC,bPSO-kNN,HBsAg,0.8
+HCC,bPSO-kNN,HBeAg,0.28
+HCC,bPSO-kNN,HBcAb,0.2
+HCC,bPSO-kNN,HCVAb,0.56
+HCC,bPSO-kNN,Cirrhosis,0.36
+HCC,bPSO-kNN,Endemic,0.68
+HCC,bPSO-kNN,Smoking,0.36
+HCC,bPSO-kNN,Diabetes,0.72
+HCC,bPSO-kNN,Obesity,0.52
+HCC,bPSO-kNN,Hemochro,0.36
+HCC,bPSO-kNN,AHT,0.28
+HCC,bPSO-kNN,CRI,0.48
+HCC,bPSO-kNN,HIV,0.4
+HCC,bPSO-kNN,NASH,0.6
+HCC,bPSO-kNN,Varices,0.24
+HCC,bPSO-kNN,Spleno,0.36
+HCC,bPSO-kNN,PHT,0.64
+HCC,bPSO-kNN,PVT,0.36
+HCC,bPSO-kNN,Metastasis,0.48
+HCC,bPSO-kNN,Hallmark,0.24
+HCC,bPSO-kNN,Age,0.56
+HCC,bPSO-kNN,Grams/day,0.48
+HCC,bPSO-kNN,Packs/year,0.36
+HCC,bPSO-kNN,PS,0.68
+HCC,bPSO-kNN,Encephalopathy,0.4
+HCC,bPSO-kNN,Ascites,0.64
+HCC,bPSO-kNN,INR,0.6
+HCC,bPSO-kNN,AFP,0.48
+HCC,bPSO-kNN,Hemoglobin,0.6
+HCC,bPSO-kNN,MCV,0.44
+HCC,bPSO-kNN,Leucocytes,0.52
+HCC,bPSO-kNN,Platelets,0.4
+HCC,bPSO-kNN,Albumin,0.56
+HCC,bPSO-kNN,Total Bil,0.4
+HCC,bPSO-kNN,ALT,0.52
+HCC,bPSO-kNN,AST,0.4
+HCC,bPSO-kNN,GGT,0.16
+HCC,bPSO-kNN,ALP,0.48
+HCC,bPSO-kNN,TP,0.16
+HCC,bPSO-kNN,Creatinine,0.48
+HCC,bPSO-kNN,Nodules,0.36
+HCC,bPSO-kNN,Major Dim,0.36
+HCC,bPSO-kNN,Dir. Bil,0.48
+HCC,bPSO-kNN,Iron,0.4
+HCC,bPSO-kNN,Sat,0.44
+HCC,bPSO-kNN,Ferritin,0.56
+ILPD,NoFS,age,1.0
+ILPD,NoFS,gender,1.0
+ILPD,NoFS,TB,1.0
+ILPD,NoFS,DB,1.0
+ILPD,NoFS,alkphos,1.0
+ILPD,NoFS,sgpt,1.0
+ILPD,NoFS,sgot,1.0
+ILPD,NoFS,TP,1.0
+ILPD,NoFS,ALB,1.0
+ILPD,NoFS,AG,1.0
+ILPD,IG,age,0.68
+ILPD,IG,gender,0.0
+ILPD,IG,TB,1.0
+ILPD,IG,DB,1.0
+ILPD,IG,alkphos,1.0
+ILPD,IG,sgpt,1.0
+ILPD,IG,sgot,1.0
+ILPD,IG,TP,0.0
+ILPD,IG,ALB,0.0
+ILPD,IG,AG,0.12
+ILPD,mRMR,age,1.0
+ILPD,mRMR,gender,1.0
+ILPD,mRMR,TB,0.56
+ILPD,mRMR,DB,0.44
+ILPD,mRMR,alkphos,0.88
+ILPD,mRMR,sgpt,0.12
+ILPD,mRMR,sgot,0.0
+ILPD,mRMR,TP,0.36
+ILPD,mRMR,ALB,0.04
+ILPD,mRMR,AG,0.6
+ILPD,L1,age,0.92
+ILPD,L1,gender,0.8
+ILPD,L1,TB,0.28
+ILPD,L1,DB,0.76
+ILPD,L1,alkphos,0.76
+ILPD,L1,sgpt,0.72
+ILPD,L1,sgot,0.48
+ILPD,L1,TP,0.68
+ILPD,L1,ALB,0.76
+ILPD,L1,AG,0.64
+ILPD,RF,age,1.0
+ILPD,RF,gender,0.0
+ILPD,RF,TB,0.64
+ILPD,RF,DB,0.0
+ILPD,RF,alkphos,1.0
+ILPD,RF,sgpt,1.0
+ILPD,RF,sgot,1.0
+ILPD,RF,TP,0.0
+ILPD,RF,ALB,0.04
+ILPD,RF,AG,0.0
+ILPD,SFS-SVM,age,0.52
+ILPD,SFS-SVM,gender,0.08
+ILPD,SFS-SVM,TB,0.08
+ILPD,SFS-SVM,DB,0.0
+ILPD,SFS-SVM,alkphos,0.0
+ILPD,SFS-SVM,sgpt,0.0
+ILPD,SFS-SVM,sgot,0.0
+ILPD,SFS-SVM,TP,0.08
+ILPD,SFS-SVM,ALB,0.32
+ILPD,SFS-SVM,AG,0.48
+ILPD,bPSO-kNN,age,0.64
+ILPD,bPSO-kNN,gender,0.44
+ILPD,bPSO-kNN,TB,0.8
+ILPD,bPSO-kNN,DB,0.6
+ILPD,bPSO-kNN,alkphos,0.64
+ILPD,bPSO-kNN,sgpt,0.6
+ILPD,bPSO-kNN,sgot,0.68
+ILPD,bPSO-kNN,TP,0.0
+ILPD,bPSO-kNN,ALB,0.04
+ILPD,bPSO-kNN,AG,0.04
+Vertebral Col.,NoFS,pelvic_incidence,1.0
+Vertebral Col.,NoFS,pelvic_tilt,1.0
+Vertebral Col.,NoFS,lumbar_lordosis,1.0
+Vertebral Col.,NoFS,sacral_slope,1.0
+Vertebral Col.,NoFS,pelvic_radius,1.0
+Vertebral Col.,NoFS,degree_spondylolisthesis,1.0
+Vertebral Col.,IG,pelvic_incidence,1.0
+Vertebral Col.,IG,pelvic_tilt,1.0
+Vertebral Col.,IG,lumbar_lordosis,1.0
+Vertebral Col.,IG,sacral_slope,1.0
+Vertebral Col.,IG,pelvic_radius,1.0
+Vertebral Col.,IG,degree_spondylolisthesis,1.0
+Vertebral Col.,mRMR,pelvic_incidence,0.12
+Vertebral Col.,mRMR,pelvic_tilt,0.84
+Vertebral Col.,mRMR,lumbar_lordosis,0.0
+Vertebral Col.,mRMR,sacral_slope,0.04
+Vertebral Col.,mRMR,pelvic_radius,1.0
+Vertebral Col.,mRMR,degree_spondylolisthesis,1.0
+Vertebral Col.,L1,pelvic_incidence,0.0
+Vertebral Col.,L1,pelvic_tilt,1.0
+Vertebral Col.,L1,lumbar_lordosis,0.92
+Vertebral Col.,L1,sacral_slope,1.0
+Vertebral Col.,L1,pelvic_radius,1.0
+Vertebral Col.,L1,degree_spondylolisthesis,1.0
+Vertebral Col.,RF,pelvic_incidence,0.0
+Vertebral Col.,RF,pelvic_tilt,0.0
+Vertebral Col.,RF,lumbar_lordosis,0.0
+Vertebral Col.,RF,sacral_slope,0.0
+Vertebral Col.,RF,pelvic_radius,0.6
+Vertebral Col.,RF,degree_spondylolisthesis,1.0
+Vertebral Col.,SFS-SVM,pelvic_incidence,0.04
+Vertebral Col.,SFS-SVM,pelvic_tilt,0.12
+Vertebral Col.,SFS-SVM,lumbar_lordosis,0.08
+Vertebral Col.,SFS-SVM,sacral_slope,0.24
+Vertebral Col.,SFS-SVM,pelvic_radius,0.2
+Vertebral Col.,SFS-SVM,degree_spondylolisthesis,1.0
+Vertebral Col.,bPSO-kNN,pelvic_incidence,0.28
+Vertebral Col.,bPSO-kNN,pelvic_tilt,0.36
+Vertebral Col.,bPSO-kNN,lumbar_lordosis,0.24
+Vertebral Col.,bPSO-kNN,sacral_slope,0.68
+Vertebral Col.,bPSO-kNN,pelvic_radius,0.68
+Vertebral Col.,bPSO-kNN,degree_spondylolisthesis,1.0
+WDBC,NoFS,mean radius,1.0
+WDBC,NoFS,mean texture,1.0
+WDBC,NoFS,mean perimeter,1.0
+WDBC,NoFS,mean area,1.0
+WDBC,NoFS,mean smoothness,1.0
+WDBC,NoFS,mean compactness,1.0
+WDBC,NoFS,mean concavity,1.0
+WDBC,NoFS,mean concave points,1.0
+WDBC,NoFS,mean symmetry,1.0
+WDBC,NoFS,mean fractal dimension,1.0
+WDBC,NoFS,radius error,1.0
+WDBC,NoFS,texture error,1.0
+WDBC,NoFS,perimeter error,1.0
+WDBC,NoFS,area error,1.0
+WDBC,NoFS,smoothness error,1.0
+WDBC,NoFS,compactness error,1.0
+WDBC,NoFS,concavity error,1.0
+WDBC,NoFS,concave points error,1.0
+WDBC,NoFS,symmetry error,1.0
+WDBC,NoFS,fractal dimension error,1.0
+WDBC,NoFS,worst radius,1.0
+WDBC,NoFS,worst texture,1.0
+WDBC,NoFS,worst perimeter,1.0
+WDBC,NoFS,worst area,1.0
+WDBC,NoFS,worst smoothness,1.0
+WDBC,NoFS,worst compactness,1.0
+WDBC,NoFS,worst concavity,1.0
+WDBC,NoFS,worst concave points,1.0
+WDBC,NoFS,worst symmetry,1.0
+WDBC,NoFS,worst fractal dimension,1.0
+WDBC,IG,mean radius,1.0
+WDBC,IG,mean texture,1.0
+WDBC,IG,mean perimeter,1.0
+WDBC,IG,mean area,1.0
+WDBC,IG,mean smoothness,1.0
+WDBC,IG,mean compactness,1.0
+WDBC,IG,mean concavity,1.0
+WDBC,IG,mean concave points,1.0
+WDBC,IG,mean symmetry,1.0
+WDBC,IG,mean fractal dimension,0.24
+WDBC,IG,radius error,1.0
+WDBC,IG,texture error,0.0
+WDBC,IG,perimeter error,1.0
+WDBC,IG,area error,1.0
+WDBC,IG,smoothness error,0.0
+WDBC,IG,compactness error,1.0
+WDBC,IG,concavity error,1.0
+WDBC,IG,concave points error,1.0
+WDBC,IG,symmetry error,0.0
+WDBC,IG,fractal dimension error,0.36
+WDBC,IG,worst radius,1.0
+WDBC,IG,worst texture,1.0
+WDBC,IG,worst perimeter,1.0
+WDBC,IG,worst area,1.0
+WDBC,IG,worst smoothness,1.0
+WDBC,IG,worst compactness,1.0
+WDBC,IG,worst concavity,1.0
+WDBC,IG,worst concave points,1.0
+WDBC,IG,worst symmetry,1.0
+WDBC,IG,worst fractal dimension,1.0
+WDBC,mRMR,mean radius,0.36
+WDBC,mRMR,mean texture,1.0
+WDBC,mRMR,mean perimeter,0.08
+WDBC,mRMR,mean area,0.56
+WDBC,mRMR,mean smoothness,0.4
+WDBC,mRMR,mean compactness,0.0
+WDBC,mRMR,mean concavity,1.0
+WDBC,mRMR,mean concave points,1.0
+WDBC,mRMR,mean symmetry,0.08
+WDBC,mRMR,mean fractal dimension,0.2
+WDBC,mRMR,radius error,0.24
+WDBC,mRMR,texture error,0.36
+WDBC,mRMR,perimeter error,0.76
+WDBC,mRMR,area error,1.0
+WDBC,mRMR,smoothness error,0.0
+WDBC,mRMR,compactness error,0.0
+WDBC,mRMR,concavity error,0.0
+WDBC,mRMR,concave points error,0.0
+WDBC,mRMR,symmetry error,0.64
+WDBC,mRMR,fractal dimension error,0.0
+WDBC,mRMR,worst radius,0.16
+WDBC,mRMR,worst texture,1.0
+WDBC,mRMR,worst perimeter,1.0
+WDBC,mRMR,worst area,0.84
+WDBC,mRMR,worst smoothness,0.92
+WDBC,mRMR,worst compactness,0.0
+WDBC,mRMR,worst concavity,1.0
+WDBC,mRMR,worst concave points,1.0
+WDBC,mRMR,worst symmetry,1.0
+WDBC,mRMR,worst fractal dimension,0.4
+WDBC,L1,mean radius,0.04
+WDBC,L1,mean texture,0.52
+WDBC,L1,mean perimeter,0.0
+WDBC,L1,mean area,0.0
+WDBC,L1,mean smoothness,0.0
+WDBC,L1,mean compactness,0.6
+WDBC,L1,mean concavity,0.52
+WDBC,L1,mean concave points,1.0
+WDBC,L1,mean symmetry,0.2
+WDBC,L1,mean fractal dimension,0.48
+WDBC,L1,radius error,1.0
+WDBC,L1,texture error,0.6
+WDBC,L1,perimeter error,0.0
+WDBC,L1,area error,0.0
+WDBC,L1,smoothness error,0.6
+WDBC,L1,compactness error,0.96
+WDBC,L1,concavity error,0.04
+WDBC,L1,concave points error,0.0
+WDBC,L1,symmetry error,0.32
+WDBC,L1,fractal dimension error,0.48
+WDBC,L1,worst radius,0.8
+WDBC,L1,worst texture,1.0
+WDBC,L1,worst perimeter,0.28
+WDBC,L1,worst area,0.48
+WDBC,L1,worst smoothness,1.0
+WDBC,L1,worst compactness,0.0
+WDBC,L1,worst concavity,0.96
+WDBC,L1,worst concave points,1.0
+WDBC,L1,worst symmetry,0.92
+WDBC,L1,worst fractal dimension,0.16
+WDBC,RF,mean radius,0.68
+WDBC,RF,mean texture,0.0
+WDBC,RF,mean perimeter,0.92
+WDBC,RF,mean area,0.84
+WDBC,RF,mean smoothness,0.0
+WDBC,RF,mean compactness,0.0
+WDBC,RF,mean concavity,0.84
+WDBC,RF,mean concave points,1.0
+WDBC,RF,mean symmetry,0.0
+WDBC,RF,mean fractal dimension,0.0
+WDBC,RF,radius error,0.0
+WDBC,RF,texture error,0.0
+WDBC,RF,perimeter error,0.0
+WDBC,RF,area error,0.56
+WDBC,RF,smoothness error,0.0
+WDBC,RF,compactness error,0.0
+WDBC,RF,concavity error,0.0
+WDBC,RF,concave points error,0.0
+WDBC,RF,symmetry error,0.0
+WDBC,RF,fractal dimension error,0.0
+WDBC,RF,worst radius,1.0
+WDBC,RF,worst texture,0.0
+WDBC,RF,worst perimeter,1.0
+WDBC,RF,worst area,1.0
+WDBC,RF,worst smoothness,0.0
+WDBC,RF,worst compactness,0.0
+WDBC,RF,worst concavity,0.6
+WDBC,RF,worst concave points,1.0
+WDBC,RF,worst symmetry,0.0
+WDBC,RF,worst fractal dimension,0.0
+WDBC,SFS-SVM,mean radius,0.24
+WDBC,SFS-SVM,mean texture,0.36
+WDBC,SFS-SVM,mean perimeter,0.08
+WDBC,SFS-SVM,mean area,0.0
+WDBC,SFS-SVM,mean smoothness,0.04
+WDBC,SFS-SVM,mean compactness,0.04
+WDBC,SFS-SVM,mean concavity,0.16
+WDBC,SFS-SVM,mean concave points,0.4
+WDBC,SFS-SVM,mean symmetry,0.08
+WDBC,SFS-SVM,mean fractal dimension,0.08
+WDBC,SFS-SVM,radius error,0.12
+WDBC,SFS-SVM,texture error,0.16
+WDBC,SFS-SVM,perimeter error,0.08
+WDBC,SFS-SVM,area error,0.12
+WDBC,SFS-SVM,smoothness error,0.08
+WDBC,SFS-SVM,compactness error,0.04
+WDBC,SFS-SVM,concavity error,0.08
+WDBC,SFS-SVM,concave points error,0.0
+WDBC,SFS-SVM,symmetry error,0.08
+WDBC,SFS-SVM,fractal dimension error,0.16
+WDBC,SFS-SVM,worst radius,0.68
+WDBC,SFS-SVM,worst texture,0.84
+WDBC,SFS-SVM,worst perimeter,0.56
+WDBC,SFS-SVM,worst area,0.2
+WDBC,SFS-SVM,worst smoothness,0.48
+WDBC,SFS-SVM,worst compactness,0.04
+WDBC,SFS-SVM,worst concavity,0.2
+WDBC,SFS-SVM,worst concave points,0.36
+WDBC,SFS-SVM,worst symmetry,0.28
+WDBC,SFS-SVM,worst fractal dimension,0.08
+WDBC,bPSO-kNN,mean radius,0.52
+WDBC,bPSO-kNN,mean texture,0.32
+WDBC,bPSO-kNN,mean perimeter,0.48
+WDBC,bPSO-kNN,mean area,0.56
+WDBC,bPSO-kNN,mean smoothness,0.48
+WDBC,bPSO-kNN,mean compactness,0.16
+WDBC,bPSO-kNN,mean concavity,0.44
+WDBC,bPSO-kNN,mean concave points,0.64
+WDBC,bPSO-kNN,mean symmetry,0.6
+WDBC,bPSO-kNN,mean fractal dimension,0.52
+WDBC,bPSO-kNN,radius error,0.4
+WDBC,bPSO-kNN,texture error,0.2
+WDBC,bPSO-kNN,perimeter error,0.36
+WDBC,bPSO-kNN,area error,0.32
+WDBC,bPSO-kNN,smoothness error,0.48
+WDBC,bPSO-kNN,compactness error,0.52
+WDBC,bPSO-kNN,concavity error,0.56
+WDBC,bPSO-kNN,concave points error,0.48
+WDBC,bPSO-kNN,symmetry error,0.36
+WDBC,bPSO-kNN,fractal dimension error,0.56
+WDBC,bPSO-kNN,worst radius,0.8
+WDBC,bPSO-kNN,worst texture,0.88
+WDBC,bPSO-kNN,worst perimeter,0.68
+WDBC,bPSO-kNN,worst area,0.64
+WDBC,bPSO-kNN,worst smoothness,0.6
+WDBC,bPSO-kNN,worst compactness,0.28
+WDBC,bPSO-kNN,worst concavity,0.8
+WDBC,bPSO-kNN,worst concave points,0.56
+WDBC,bPSO-kNN,worst symmetry,0.36
+WDBC,bPSO-kNN,worst fractal dimension,0.32

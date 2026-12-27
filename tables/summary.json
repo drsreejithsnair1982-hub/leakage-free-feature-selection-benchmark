@@ -1,0 +1,282 @@
+{
+ "n_p05": 3,
+ "n_holm05": 0,
+ "n_bh05": 0,
+ "n_equiv_1pt": 4,
+ "n_equiv_2pt": 13,
+ "n_tests": 42,
+ "cross_all7": {
+  "friedman_chi2": 19.68797953964194,
+  "friedman_p": 0.003146555371451979,
+  "n_datasets": 7,
+  "W_SFS-SVM_vs_NoFS": {
+   "mean_diff": -3.0624975079889643,
+   "W": 0.0,
+   "p": 0.015625,
+   "p_holm_7": 0.109375,
+   "p_holm_3": 0.046875
+  },
+  "W_SFS-SVM_vs_IG": {
+   "mean_diff": -3.5111568706210363,
+   "W": 0.0,
+   "p": 0.015625,
+   "p_holm_7": 0.109375,
+   "p_holm_3": 0.046875
+  },
+  "W_IG_vs_NoFS": {
+   "mean_diff": 0.4486593626320722,
+   "W": 5.0,
+   "p": 0.3125,
+   "p_holm_7": 0.65625,
+   "p_holm_3": 0.3125
+  },
+  "W_bPSO-kNN_vs_NoFS": {
+   "mean_diff": -1.523810673237239,
+   "W": 0.0,
+   "p": 0.015625,
+   "p_holm_7": 0.109375
+  },
+  "W_L1_vs_NoFS": {
+   "mean_diff": -0.2624859181317376,
+   "W": 9.0,
+   "p": 0.46875,
+   "p_holm_7": 0.65625
+  },
+  "W_mRMR_vs_NoFS": {
+   "mean_diff": -0.8869495098269786,
+   "W": 2.0,
+   "p": 0.046875,
+   "p_holm_7": 0.1875
+  },
+  "W_RF_vs_NoFS": {
+   "mean_diff": -0.6531138000333446,
+   "W": 6.0,
+   "p": 0.21875,
+   "p_holm_7": 0.65625
+  }
+ },
+ "cross_all7_bacc": {
+  "friedman_chi2": 23.923273657289005,
+  "friedman_p": 0.0005395034099638065,
+  "n_datasets": 7,
+  "W_SFS-SVM_vs_NoFS": {
+   "mean_diff": -4.990800084142463,
+   "W": 0.0,
+   "p": 0.015625,
+   "p_holm_7": 0.109375,
+   "p_holm_3": 0.046875
+  },
+  "W_SFS-SVM_vs_IG": {
+   "mean_diff": -5.440196268491634,
+   "W": 0.0,
+   "p": 0.015625,
+   "p_holm_7": 0.109375,
+   "p_holm_3": 0.046875
+  },
+  "W_IG_vs_NoFS": {
+   "mean_diff": 0.449396184349171,
+   "W": 1.0,
+   "p": 0.0625,
+   "p_holm_7": 0.25,
+   "p_holm_3": 0.0625
+  },
+  "W_bPSO-kNN_vs_NoFS": {
+   "mean_diff": -1.4148152478972296,
+   "W": 0.0,
+   "p": 0.015625,
+   "p_holm_7": 0.109375
+  },
+  "W_L1_vs_NoFS": {
+   "mean_diff": -0.46490072829120827,
+   "W": 6.0,
+   "p": 0.21875,
+   "p_holm_7": 0.4375
+  },
+  "W_mRMR_vs_NoFS": {
+   "mean_diff": -0.5561519895710977,
+   "W": 4.0,
+   "p": 0.109375,
+   "p_holm_7": 0.328125
+  },
+  "W_RF_vs_NoFS": {
+   "mean_diff": -0.5437905944314078,
+   "W": 7.0,
+   "p": 0.296875,
+   "p_holm_7": 0.4375
+  }
+ },
+ "cross_without_statlog": {
+  "friedman_chi2": 16.495522388059683,
+  "friedman_p": 0.01132751894622116,
+  "n_datasets": 6,
+  "W_SFS-SVM_vs_NoFS": {
+   "mean_diff": -2.4445186975920628,
+   "W": 0.0,
+   "p": 0.03125,
+   "p_holm_7": 0.21875,
+   "p_holm_3": 0.09375
+  },
+  "W_SFS-SVM_vs_IG": {
+   "mean_diff": -2.9556089416504676,
+   "W": 0.0,
+   "p": 0.03125,
+   "p_holm_7": 0.21875,
+   "p_holm_3": 0.09375
+  },
+  "W_IG_vs_NoFS": {
+   "mean_diff": 0.5110902440584049,
+   "W": 4.0,
+   "p": 0.4375,
+   "p_holm_7": 0.875,
+   "p_holm_3": 0.4375
+  },
+  "W_bPSO-kNN_vs_NoFS": {
+   "mean_diff": -1.5308655385298653,
+   "W": 0.0,
+   "p": 0.03125,
+   "p_holm_7": 0.21875
+  },
+  "W_L1_vs_NoFS": {
+   "mean_diff": -0.2790730773265331,
+   "W": 7.0,
+   "p": 0.5625,
+   "p_holm_7": 0.875
+  },
+  "W_mRMR_vs_NoFS": {
+   "mean_diff": -0.8594657861561666,
+   "W": 2.0,
+   "p": 0.09375,
+   "p_holm_7": 0.375
+  },
+  "W_RF_vs_NoFS": {
+   "mean_diff": -0.7792500506561856,
+   "W": 3.0,
+   "p": 0.15625,
+   "p_holm_7": 0.46875
+  }
+ },
+ "cross_without_statlog_bacc": {
+  "friedman_chi2": 19.970149253731336,
+  "friedman_p": 0.0028034793140862186,
+  "n_datasets": 6,
+  "W_SFS-SVM_vs_NoFS": {
+   "mean_diff": -4.7003778759439845,
+   "W": 0.0,
+   "p": 0.03125,
+   "p_holm_7": 0.21875,
+   "p_holm_3": 0.09375
+  },
+  "W_SFS-SVM_vs_IG": {
+   "mean_diff": -5.2074512021291275,
+   "W": 0.0,
+   "p": 0.03125,
+   "p_holm_7": 0.21875,
+   "p_holm_3": 0.09375
+  },
+  "W_IG_vs_NoFS": {
+   "mean_diff": 0.507073326185143,
+   "W": 1.0,
+   "p": 0.125,
+   "p_holm_7": 0.5,
+   "p_holm_3": 0.125
+  },
+  "W_bPSO-kNN_vs_NoFS": {
+   "mean_diff": -1.4267289003245456,
+   "W": 0.0,
+   "p": 0.03125,
+   "p_holm_7": 0.21875
+  },
+  "W_L1_vs_NoFS": {
+   "mean_diff": -0.5134952941175209,
+   "W": 5.0,
+   "p": 0.3125,
+   "p_holm_7": 0.65625
+  },
+  "W_mRMR_vs_NoFS": {
+   "mean_diff": -0.47884398783294796,
+   "W": 4.0,
+   "p": 0.21875,
+   "p_holm_7": 0.65625
+  },
+  "W_RF_vs_NoFS": {
+   "mean_diff": -0.6460890268366436,
+   "W": 4.0,
+   "p": 0.21875,
+   "p_holm_7": 0.65625
+  }
+ },
+ "wdbc_ig": {
+  "mean_n": 25.6,
+  "min_n": 25,
+  "max_n": 27,
+  "jaccard": 0.9674691358024692
+ },
+ "hardware": {
+  "Architecture": "x86_64",
+  "CPU(s)": "2",
+  "Model name": "Intel(R) Xeon(R) Processor @ 2.10GHz"
+ },
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1"
+ },
+ "vertebral": {
+  "with_DS_acc": {
+   "NoFS": 78.94,
+   "IG": 78.94,
+   "mRMR": 79.02,
+   "L1": 79.65,
+   "RF": 77.15,
+   "SFS-SVM": 77.78,
+   "bPSO-kNN": 78.23
+  },
+  "without_DS_acc": {
+   "NoFS": 75.19,
+   "IG": 75.19,
+   "mRMR": 75.38,
+   "L1": 75.9,
+   "RF": 71.29,
+   "SFS-SVM": 75.77,
+   "bPSO-kNN": 74.63
+  },
+  "with_DS_bacc": {
+   "NoFS": 80.28,
+   "IG": 80.28,
+   "mRMR": 80.87,
+   "L1": 80.97,
+   "RF": 79.7,
+   "SFS-SVM": 80.12,
+   "bPSO-kNN": 80.07
+  },
+  "without_DS_bacc": {
+   "NoFS": 75.84,
+   "IG": 75.84,
+   "mRMR": 76.3,
+   "L1": 76.37,
+   "RF": 72.15,
+   "SFS-SVM": 76.27,
+   "bPSO-kNN": 75.22
+  },
+  "with_DS_nsel": {
+   "NoFS": 6.0,
+   "IG": 6.0,
+   "mRMR": 3.0,
+   "L1": 4.92,
+   "RF": 1.6,
+   "SFS-SVM": 1.68,
+   "bPSO-kNN": 3.24
+  },
+  "without_DS_nsel": {
+   "NoFS": 5.0,
+   "IG": 5.0,
+   "mRMR": 3.0,
+   "L1": 3.72,
+   "RF": 2.0,
+   "SFS-SVM": 3.72,
+   "bPSO-kNN": 3.04
+  }
+ }
+}

@@ -1,0 +1,981 @@
+dataset,selector,acc,arm,metric,bacc
+Cleveland,IG,82.51475409836065,base,acc,
+Cleveland,L1,81.8375956284153,base,acc,
+Cleveland,NoFS,82.32699453551912,base,acc,
+Cleveland,RF,81.41945355191257,base,acc,
+Cleveland,SFS-SVM,76.73857923497268,base,acc,
+Cleveland,bPSO-kNN,80.45639344262295,base,acc,
+Cleveland,mRMR,82.11868852459017,base,acc,
+HCC,IG,68.36363636363636,base,acc,
+HCC,L1,67.87878787878788,base,acc,
+HCC,NoFS,68.7030303030303,base,acc,
+HCC,RF,69.45454545454545,base,acc,
+HCC,SFS-SVM,65.13939393939394,base,acc,
+HCC,bPSO-kNN,67.63636363636364,base,acc,
+HCC,mRMR,67.63636363636364,base,acc,
+Hepatitis,IG,79.43225806451613,base,acc,
+Hepatitis,L1,74.86451612903225,base,acc,
+Hepatitis,NoFS,77.13548387096775,base,acc,
+Hepatitis,RF,76.30967741935484,base,acc,
+Hepatitis,SFS-SVM,75.69032258064516,base,acc,
+Hepatitis,bPSO-kNN,75.45806451612903,base,acc,
+Hepatitis,mRMR,73.90967741935484,base,acc,
+ILPD,IG,62.672679045092835,base,acc,
+ILPD,L1,62.14087827880931,base,acc,
+ILPD,NoFS,61.695137046861184,base,acc,
+ILPD,RF,61.84084880636605,base,acc,
+ILPD,SFS-SVM,59.43607427055703,base,acc,
+ILPD,bPSO-kNN,60.949661066902436,base,acc,
+ILPD,mRMR,61.02399056881816,base,acc,
+Statlog Heart,IG,81.98518518518519,base,acc,
+Statlog Heart,L1,81.52592592592593,base,acc,
+Statlog Heart,NoFS,81.91111111111111,base,acc,
+Statlog Heart,RF,82.01481481481481,base,acc,
+Statlog Heart,SFS-SVM,74.4888888888889,base,acc,
+Statlog Heart,bPSO-kNN,79.4962962962963,base,acc,
+Statlog Heart,mRMR,80.85925925925926,base,acc,
+Vertebral Col.,IG,78.94193548387096,base,acc,
+Vertebral Col.,L1,79.49677419354839,base,acc,
+Vertebral Col.,NoFS,78.94193548387096,base,acc,
+Vertebral Col.,RF,77.1483870967742,base,acc,
+Vertebral Col.,SFS-SVM,77.66451612903225,base,acc,
+Vertebral Col.,bPSO-kNN,78.47741935483872,base,acc,
+Vertebral Col.,mRMR,79.01935483870967,base,acc,
+WDBC,IG,96.0361434559851,base,acc,
+WDBC,L1,95.6780003105108,base,acc,
+WDBC,NoFS,96.0922838068623,base,acc,
+WDBC,RF,94.04645241422139,base,acc,
+WDBC,SFS-SVM,95.69892873777364,base,acc,
+WDBC,bPSO-kNN,95.93740102468561,base,acc,
+WDBC,mRMR,96.02999534233814,base,acc,
+Cleveland,IG,,base,bacc,82.29914622414623
+Cleveland,L1,,base,bacc,81.57841510341511
+Cleveland,NoFS,,base,bacc,82.04467291967292
+Cleveland,RF,,base,bacc,81.15314454064455
+Cleveland,SFS-SVM,,base,bacc,76.64383116883117
+Cleveland,bPSO-kNN,,base,bacc,80.19578523328524
+Cleveland,mRMR,,base,bacc,81.9209114959115
+HCC,IG,,base,bacc,67.0476923076923
+HCC,L1,,base,bacc,66.63142857142857
+HCC,NoFS,,base,bacc,66.57413919413919
+HCC,RF,,base,bacc,68.24989010989012
+HCC,SFS-SVM,,base,bacc,63.18622710622711
+HCC,bPSO-kNN,,base,bacc,65.85567765567765
+HCC,mRMR,,base,bacc,65.52556776556777
+Hepatitis,IG,,base,bacc,75.89980952380952
+Hepatitis,L1,,base,bacc,72.92323809523809
+Hepatitis,NoFS,,base,bacc,74.43533333333333
+Hepatitis,RF,,base,bacc,72.29447619047619
+Hepatitis,SFS-SVM,,base,bacc,65.77428571428571
+Hepatitis,bPSO-kNN,,base,bacc,72.35971428571429
+Hepatitis,mRMR,,base,bacc,73.97066666666667
+ILPD,IG,,base,bacc,67.1332563255313
+ILPD,L1,,base,bacc,62.92997045477555
+ILPD,NoFS,,base,bacc,66.21498676140774
+ILPD,RF,,base,bacc,66.21145268622236
+ILPD,SFS-SVM,,base,bacc,56.6508932598231
+ILPD,bPSO-kNN,,base,bacc,64.96413952218346
+ILPD,mRMR,,base,bacc,64.510101521441
+Statlog Heart,IG,,base,bacc,81.73333333333333
+Statlog Heart,L1,,base,bacc,81.27
+Statlog Heart,NoFS,,base,bacc,81.63
+Statlog Heart,RF,,base,bacc,81.7
+Statlog Heart,SFS-SVM,,base,bacc,74.22
+Statlog Heart,bPSO-kNN,,base,bacc,79.24666666666667
+Statlog Heart,mRMR,,base,bacc,80.61
+Vertebral Col.,IG,,base,bacc,80.27714285714285
+Vertebral Col.,L1,,base,bacc,80.78095238095239
+Vertebral Col.,NoFS,,base,bacc,80.27714285714285
+Vertebral Col.,RF,,base,bacc,79.69714285714286
+Vertebral Col.,SFS-SVM,,base,bacc,79.99428571428571
+Vertebral Col.,bPSO-kNN,,base,bacc,80.31142857142858
+Vertebral Col.,mRMR,,base,bacc,80.86857142857143
+WDBC,IG,,base,bacc,95.66161698875423
+WDBC,L1,,base,bacc,95.25581421344604
+WDBC,NoFS,,base,bacc,95.72994920426954
+WDBC,RF,,base,bacc,93.79358372456964
+WDBC,SFS-SVM,,base,bacc,95.21781775926878
+WDBC,bPSO-kNN,,base,bacc,95.53060325778964
+WDBC,mRMR,,base,bacc,95.60734146480952
+Cleveland,IG,82.51475409836065,final,acc,
+Cleveland,L1,81.93005464480873,final,acc,
+Cleveland,NoFS,82.32699453551912,final,acc,
+Cleveland,RF,81.41945355191257,final,acc,
+Cleveland,SFS-SVM,76.53704918032787,final,acc,
+Cleveland,bPSO-kNN,80.0351912568306,final,acc,
+Cleveland,mRMR,82.11868852459017,final,acc,
+HCC,IG,68.36363636363636,final,acc,
+HCC,L1,67.80606060606061,final,acc,
+HCC,NoFS,68.7030303030303,final,acc,
+HCC,RF,69.45454545454545,final,acc,
+HCC,SFS-SVM,63.8060606060606,final,acc,
+HCC,bPSO-kNN,65.69696969696969,final,acc,
+HCC,mRMR,67.63636363636364,final,acc,
+Hepatitis,IG,79.43225806451613,final,acc,
+Hepatitis,L1,75.81935483870967,final,acc,
+Hepatitis,NoFS,77.13548387096775,final,acc,
+Hepatitis,RF,76.30967741935484,final,acc,
+Hepatitis,SFS-SVM,76.56774193548387,final,acc,
+Hepatitis,bPSO-kNN,75.01935483870967,final,acc,
+Hepatitis,mRMR,73.90967741935484,final,acc,
+ILPD,IG,62.672679045092835,final,acc,
+ILPD,L1,62.27262010020631,final,acc,
+ILPD,NoFS,61.695137046861184,final,acc,
+ILPD,RF,61.84084880636605,final,acc,
+ILPD,SFS-SVM,59.620218096080166,final,acc,
+ILPD,bPSO-kNN,60.87214854111406,final,acc,
+ILPD,mRMR,61.02399056881816,final,acc,
+Statlog Heart,IG,81.98518518518519,final,acc,
+Statlog Heart,L1,81.74814814814815,final,acc,
+Statlog Heart,NoFS,81.91111111111111,final,acc,
+Statlog Heart,RF,82.01481481481481,final,acc,
+Statlog Heart,SFS-SVM,75.14074074074074,final,acc,
+Statlog Heart,bPSO-kNN,80.42962962962963,final,acc,
+Statlog Heart,mRMR,80.85925925925926,final,acc,
+Vertebral Col.,IG,78.94193548387096,final,acc,
+Vertebral Col.,L1,79.65161290322581,final,acc,
+Vertebral Col.,NoFS,78.94193548387096,final,acc,
+Vertebral Col.,RF,77.1483870967742,final,acc,
+Vertebral Col.,SFS-SVM,77.78064516129032,final,acc,
+Vertebral Col.,bPSO-kNN,78.23225806451613,final,acc,
+Vertebral Col.,mRMR,79.01935483870967,final,acc,
+WDBC,IG,96.0361434559851,final,acc,
+WDBC,L1,95.74072349014128,final,acc,
+WDBC,NoFS,96.0922838068623,final,acc,
+WDBC,RF,94.04645241422139,final,acc,
+WDBC,SFS-SVM,95.91603788231642,final,acc,
+WDBC,bPSO-kNN,95.85374941779227,final,acc,
+WDBC,mRMR,96.02999534233814,final,acc,
+Cleveland,IG,,final,bacc,82.29914622414623
+Cleveland,L1,,final,bacc,81.66718374218374
+Cleveland,NoFS,,final,bacc,82.04467291967292
+Cleveland,RF,,final,bacc,81.15314454064455
+Cleveland,SFS-SVM,,final,bacc,76.45063732563733
+Cleveland,bPSO-kNN,,final,bacc,79.79426406926407
+Cleveland,mRMR,,final,bacc,81.9209114959115
+HCC,IG,,final,bacc,67.0476923076923
+HCC,L1,,final,bacc,66.62227106227107
+HCC,NoFS,,final,bacc,66.57413919413919
+HCC,RF,,final,bacc,68.24989010989012
+HCC,SFS-SVM,,final,bacc,61.7618315018315
+HCC,bPSO-kNN,,final,bacc,64.4992673992674
+HCC,mRMR,,final,bacc,65.52556776556777
+Hepatitis,IG,,final,bacc,75.89980952380952
+Hepatitis,L1,,final,bacc,73.67809523809524
+Hepatitis,NoFS,,final,bacc,74.43533333333333
+Hepatitis,RF,,final,bacc,72.29447619047619
+Hepatitis,SFS-SVM,,final,bacc,66.17399999999999
+Hepatitis,bPSO-kNN,,final,bacc,71.85438095238095
+Hepatitis,mRMR,,final,bacc,73.97066666666667
+ILPD,IG,,final,bacc,67.1332563255313
+ILPD,L1,,final,bacc,63.957023817193914
+ILPD,NoFS,,final,bacc,66.21498676140774
+ILPD,RF,,final,bacc,66.21145268622236
+ILPD,SFS-SVM,,final,bacc,57.1190289040041
+ILPD,bPSO-kNN,,final,bacc,65.024844066871
+ILPD,mRMR,,final,bacc,64.510101521441
+Statlog Heart,IG,,final,bacc,81.73333333333333
+Statlog Heart,L1,,final,bacc,81.45666666666666
+Statlog Heart,NoFS,,final,bacc,81.63
+Statlog Heart,RF,,final,bacc,81.7
+Statlog Heart,SFS-SVM,,final,bacc,74.89666666666666
+Statlog Heart,bPSO-kNN,,final,bacc,80.28666666666666
+Statlog Heart,mRMR,,final,bacc,80.61
+Vertebral Col.,IG,,final,bacc,80.27714285714285
+Vertebral Col.,L1,,final,bacc,80.96857142857142
+Vertebral Col.,NoFS,,final,bacc,80.27714285714285
+Vertebral Col.,RF,,final,bacc,79.69714285714286
+Vertebral Col.,SFS-SVM,,final,bacc,80.12190476190476
+Vertebral Col.,bPSO-kNN,,final,bacc,80.06761904761905
+Vertebral Col.,mRMR,,final,bacc,80.86857142857143
+WDBC,IG,,final,bacc,95.66161698875423
+WDBC,L1,,final,bacc,95.30210721694507
+WDBC,NoFS,,final,bacc,95.72994920426954
+WDBC,RF,,final,bacc,93.79358372456964
+WDBC,SFS-SVM,,final,bacc,95.446554520924
+WDBC,bPSO-kNN,,final,bacc,95.47547533261584
+WDBC,mRMR,,final,bacc,95.60734146480952
+Cleveland,IG,82.60765027322404,leak_prep,acc,
+Cleveland,L1,81.86404371584699,leak_prep,acc,
+Cleveland,NoFS,82.35366120218579,leak_prep,acc,
+Cleveland,RF,81.31409836065573,leak_prep,acc,
+Cleveland,SFS-SVM,76.69814207650273,leak_prep,acc,
+Cleveland,bPSO-kNN,81.07715846994536,leak_prep,acc,
+Cleveland,mRMR,82.13202185792349,leak_prep,acc,
+HCC,IG,67.92727272727272,leak_prep,acc,
+HCC,L1,68.12121212121212,leak_prep,acc,
+HCC,NoFS,68.9939393939394,leak_prep,acc,
+HCC,RF,69.18787878787879,leak_prep,acc,
+HCC,SFS-SVM,63.85454545454545,leak_prep,acc,
+HCC,bPSO-kNN,66.54545454545455,leak_prep,acc,
+HCC,mRMR,67.49090909090908,leak_prep,acc,
+Hepatitis,IG,79.63870967741936,leak_prep,acc,
+Hepatitis,L1,74.52903225806452,leak_prep,acc,
+Hepatitis,NoFS,77.18709677419355,leak_prep,acc,
+Hepatitis,RF,76.49032258064516,leak_prep,acc,
+Hepatitis,SFS-SVM,75.48387096774194,leak_prep,acc,
+Hepatitis,bPSO-kNN,76.69677419354839,leak_prep,acc,
+Hepatitis,mRMR,73.6774193548387,leak_prep,acc,
+ILPD,IG,62.76811081638668,leak_prep,acc,
+ILPD,L1,61.82581786030062,leak_prep,acc,
+ILPD,NoFS,61.40730916592986,leak_prep,acc,
+ILPD,RF,61.909519599174764,leak_prep,acc,
+ILPD,SFS-SVM,59.312348953728254,leak_prep,acc,
+ILPD,bPSO-kNN,61.284703801945184,leak_prep,acc,
+ILPD,mRMR,60.86660772178013,leak_prep,acc,
+Statlog Heart,IG,81.92592592592592,leak_prep,acc,
+Statlog Heart,L1,81.46666666666667,leak_prep,acc,
+Statlog Heart,NoFS,81.98518518518519,leak_prep,acc,
+Statlog Heart,RF,82.1037037037037,leak_prep,acc,
+Statlog Heart,SFS-SVM,74.8,leak_prep,acc,
+Statlog Heart,bPSO-kNN,79.58518518518518,leak_prep,acc,
+Statlog Heart,mRMR,80.85925925925926,leak_prep,acc,
+Vertebral Col.,IG,78.70967741935483,leak_prep,acc,
+Vertebral Col.,L1,79.26451612903226,leak_prep,acc,
+Vertebral Col.,NoFS,78.70967741935483,leak_prep,acc,
+Vertebral Col.,RF,77.05806451612904,leak_prep,acc,
+Vertebral Col.,SFS-SVM,76.8258064516129,leak_prep,acc,
+Vertebral Col.,bPSO-kNN,77.78064516129032,leak_prep,acc,
+Vertebral Col.,mRMR,78.98064516129033,leak_prep,acc,
+WDBC,IG,95.98702064896756,leak_prep,acc,
+WDBC,L1,95.84052165812763,leak_prep,acc,
+WDBC,NoFS,96.02912591212545,leak_prep,acc,
+WDBC,RF,94.05346995808104,leak_prep,acc,
+WDBC,SFS-SVM,95.93063188945817,leak_prep,acc,
+WDBC,bPSO-kNN,95.81859959633597,leak_prep,acc,
+WDBC,mRMR,95.9669616519174,leak_prep,acc,
+Cleveland,IG,,leak_prep,bacc,82.38042328042327
+Cleveland,L1,,leak_prep,bacc,81.60554954304955
+Cleveland,NoFS,,leak_prep,bacc,82.08368807118808
+Cleveland,RF,,leak_prep,bacc,81.05818903318904
+Cleveland,SFS-SVM,,leak_prep,bacc,76.60930134680135
+Cleveland,bPSO-kNN,,leak_prep,bacc,80.84198532948533
+Cleveland,mRMR,,leak_prep,bacc,81.93572631072631
+HCC,IG,,leak_prep,bacc,66.63010989010989
+HCC,L1,,leak_prep,bacc,66.83648351648351
+HCC,NoFS,,leak_prep,bacc,66.79611721611721
+HCC,RF,,leak_prep,bacc,67.88901098901098
+HCC,SFS-SVM,,leak_prep,bacc,61.51992673992673
+HCC,bPSO-kNN,,leak_prep,bacc,64.4632967032967
+HCC,mRMR,,leak_prep,bacc,65.32857142857142
+Hepatitis,IG,,leak_prep,bacc,76.24
+Hepatitis,L1,,leak_prep,bacc,72.72495238095237
+Hepatitis,NoFS,,leak_prep,bacc,74.5104761904762
+Hepatitis,RF,,leak_prep,bacc,72.48476190476191
+Hepatitis,SFS-SVM,,leak_prep,bacc,65.40676190476191
+Hepatitis,bPSO-kNN,,leak_prep,bacc,73.83790476190477
+Hepatitis,mRMR,,leak_prep,bacc,73.7627619047619
+ILPD,IG,,leak_prep,bacc,67.12505146636968
+ILPD,L1,,leak_prep,bacc,63.870010830180924
+ILPD,NoFS,,leak_prep,bacc,65.80390254677994
+ILPD,RF,,leak_prep,bacc,66.20359850402373
+ILPD,SFS-SVM,,leak_prep,bacc,56.788170251671325
+ILPD,bPSO-kNN,,leak_prep,bacc,65.41682605134058
+ILPD,mRMR,,leak_prep,bacc,64.35940093452496
+Statlog Heart,IG,,leak_prep,bacc,81.67666666666666
+Statlog Heart,L1,,leak_prep,bacc,81.22
+Statlog Heart,NoFS,,leak_prep,bacc,81.71000000000001
+Statlog Heart,RF,,leak_prep,bacc,81.81
+Statlog Heart,SFS-SVM,,leak_prep,bacc,74.49333333333334
+Statlog Heart,bPSO-kNN,,leak_prep,bacc,79.38333333333334
+Statlog Heart,mRMR,,leak_prep,bacc,80.61333333333333
+Vertebral Col.,IG,,leak_prep,bacc,79.98
+Vertebral Col.,L1,,leak_prep,bacc,80.49428571428571
+Vertebral Col.,NoFS,,leak_prep,bacc,79.98
+Vertebral Col.,RF,,leak_prep,bacc,79.59904761904762
+Vertebral Col.,SFS-SVM,,leak_prep,bacc,79.33333333333333
+Vertebral Col.,bPSO-kNN,,leak_prep,bacc,79.72380952380952
+Vertebral Col.,mRMR,,leak_prep,bacc,80.75619047619047
+WDBC,IG,,leak_prep,bacc,95.63498432455197
+WDBC,L1,,leak_prep,bacc,95.39216773509273
+WDBC,NoFS,,leak_prep,bacc,95.66121535414034
+WDBC,RF,,leak_prep,bacc,93.80265130836699
+WDBC,SFS-SVM,,leak_prep,bacc,95.467843495079
+WDBC,bPSO-kNN,,leak_prep,bacc,95.44861000629098
+WDBC,mRMR,,leak_prep,bacc,95.56803404405763
+Cleveland,IG,82.59344262295082,leak_sel,acc,
+Cleveland,L1,82.32699453551912,leak_sel,acc,
+Cleveland,NoFS,82.32699453551912,leak_sel,acc,
+Cleveland,RF,81.48633879781421,leak_sel,acc,
+Cleveland,SFS-SVM,82.40655737704918,leak_sel,acc,
+Cleveland,bPSO-kNN,80.85136612021859,leak_sel,acc,
+Cleveland,mRMR,82.19693989071038,leak_sel,acc,
+HCC,IG,69.43030303030304,leak_sel,acc,
+HCC,L1,69.6,leak_sel,acc,
+HCC,NoFS,68.7030303030303,leak_sel,acc,
+HCC,RF,69.74545454545455,leak_sel,acc,
+HCC,SFS-SVM,70.66666666666667,leak_sel,acc,
+HCC,bPSO-kNN,68.92121212121212,leak_sel,acc,
+HCC,mRMR,70.10909090909091,leak_sel,acc,
+Hepatitis,IG,80.23225806451613,leak_sel,acc,
+Hepatitis,L1,77.10967741935484,leak_sel,acc,
+Hepatitis,NoFS,77.13548387096775,leak_sel,acc,
+Hepatitis,RF,78.96774193548387,leak_sel,acc,
+Hepatitis,SFS-SVM,76.02580645161291,leak_sel,acc,
+Hepatitis,bPSO-kNN,72.7483870967742,leak_sel,acc,
+Hepatitis,mRMR,73.96129032258064,leak_sel,acc,
+ILPD,IG,63.36575302092543,leak_sel,acc,
+ILPD,L1,61.695137046861184,leak_sel,acc,
+ILPD,NoFS,61.695137046861184,leak_sel,acc,
+ILPD,RF,63.09832007073386,leak_sel,acc,
+ILPD,SFS-SVM,57.85758915414089,leak_sel,acc,
+ILPD,bPSO-kNN,61.82905982905983,leak_sel,acc,
+ILPD,mRMR,60.742705570291776,leak_sel,acc,
+Statlog Heart,IG,82.14814814814815,leak_sel,acc,
+Statlog Heart,L1,81.91111111111111,leak_sel,acc,
+Statlog Heart,NoFS,81.91111111111111,leak_sel,acc,
+Statlog Heart,RF,82.1037037037037,leak_sel,acc,
+Statlog Heart,SFS-SVM,81.95555555555555,leak_sel,acc,
+Statlog Heart,bPSO-kNN,81.73333333333333,leak_sel,acc,
+Statlog Heart,mRMR,81.62962962962963,leak_sel,acc,
+Vertebral Col.,IG,78.94193548387096,leak_sel,acc,
+Vertebral Col.,L1,79.52258064516128,leak_sel,acc,
+Vertebral Col.,NoFS,78.94193548387096,leak_sel,acc,
+Vertebral Col.,RF,78.96774193548387,leak_sel,acc,
+Vertebral Col.,SFS-SVM,76.73548387096774,leak_sel,acc,
+Vertebral Col.,bPSO-kNN,79.18709677419355,leak_sel,acc,
+Vertebral Col.,mRMR,78.96774193548387,leak_sel,acc,
+WDBC,IG,96.09240801117839,leak_sel,acc,
+WDBC,L1,96.08570097810899,leak_sel,acc,
+WDBC,NoFS,96.0922838068623,leak_sel,acc,
+WDBC,RF,94.16556435336128,leak_sel,acc,
+WDBC,SFS-SVM,95.90957925787922,leak_sel,acc,
+WDBC,bPSO-kNN,95.58503337990996,leak_sel,acc,
+WDBC,mRMR,96.08601148889925,leak_sel,acc,
+Cleveland,IG,,leak_sel,bacc,82.3762025012025
+Cleveland,L1,,leak_sel,bacc,82.04467291967292
+Cleveland,NoFS,,leak_sel,bacc,82.04467291967292
+Cleveland,RF,,leak_sel,bacc,81.21740019240019
+Cleveland,SFS-SVM,,leak_sel,bacc,82.11322751322751
+Cleveland,bPSO-kNN,,leak_sel,bacc,80.6467352092352
+Cleveland,mRMR,,leak_sel,bacc,82.00830928330929
+HCC,IG,,leak_sel,bacc,68.38102564102564
+HCC,L1,,leak_sel,bacc,68.52461538461539
+HCC,NoFS,,leak_sel,bacc,66.57413919413919
+HCC,RF,,leak_sel,bacc,68.39326007326008
+HCC,SFS-SVM,,leak_sel,bacc,69.87626373626374
+HCC,bPSO-kNN,,leak_sel,bacc,66.93421245421246
+HCC,mRMR,,leak_sel,bacc,68.12813186813187
+Hepatitis,IG,,leak_sel,bacc,77.2484761904762
+Hepatitis,L1,,leak_sel,bacc,74.56066666666666
+Hepatitis,NoFS,,leak_sel,bacc,74.43533333333333
+Hepatitis,RF,,leak_sel,bacc,76.10438095238095
+Hepatitis,SFS-SVM,,leak_sel,bacc,69.62419047619048
+Hepatitis,bPSO-kNN,,leak_sel,bacc,72.74704761904762
+Hepatitis,mRMR,,leak_sel,bacc,75.41438095238095
+ILPD,IG,,leak_sel,bacc,67.74535698178505
+ILPD,L1,,leak_sel,bacc,66.21498676140774
+ILPD,NoFS,,leak_sel,bacc,66.21498676140774
+ILPD,RF,,leak_sel,bacc,67.48110793057639
+ILPD,SFS-SVM,,leak_sel,bacc,57.52078351603511
+ILPD,bPSO-kNN,,leak_sel,bacc,65.93821949371205
+ILPD,mRMR,,leak_sel,bacc,63.82491677941714
+Statlog Heart,IG,,leak_sel,bacc,81.89666666666666
+Statlog Heart,L1,,leak_sel,bacc,81.63
+Statlog Heart,NoFS,,leak_sel,bacc,81.63
+Statlog Heart,RF,,leak_sel,bacc,81.78
+Statlog Heart,SFS-SVM,,leak_sel,bacc,81.72
+Statlog Heart,bPSO-kNN,,leak_sel,bacc,81.48666666666666
+Statlog Heart,mRMR,,leak_sel,bacc,81.36
+Vertebral Col.,IG,,leak_sel,bacc,80.27714285714285
+Vertebral Col.,L1,,leak_sel,bacc,80.8104761904762
+Vertebral Col.,NoFS,,leak_sel,bacc,80.27714285714285
+Vertebral Col.,RF,,leak_sel,bacc,81.48
+Vertebral Col.,SFS-SVM,,leak_sel,bacc,79.37142857142857
+Vertebral Col.,bPSO-kNN,,leak_sel,bacc,81.51619047619047
+Vertebral Col.,mRMR,,leak_sel,bacc,80.82000000000001
+WDBC,IG,,leak_sel,bacc,95.71851392593285
+WDBC,L1,,leak_sel,bacc,95.71294511253568
+WDBC,NoFS,,leak_sel,bacc,95.72994920426954
+WDBC,RF,,leak_sel,bacc,93.99859830819543
+WDBC,SFS-SVM,,leak_sel,bacc,95.69442494761853
+WDBC,bPSO-kNN,,leak_sel,bacc,95.05433973349139
+WDBC,mRMR,,leak_sel,bacc,95.69387305746625
+Cleveland,IG,82.79291375291375,leak_smote,acc,
+Cleveland,L1,82.34965034965035,leak_smote,acc,
+Cleveland,NoFS,82.49585081585082,leak_smote,acc,
+Cleveland,RF,81.70610722610722,leak_smote,acc,
+Cleveland,SFS-SVM,76.51543123543124,leak_smote,acc,
+Cleveland,bPSO-kNN,79.18004662004662,leak_smote,acc,
+Cleveland,mRMR,81.58284382284383,leak_smote,acc,
+HCC,IG,71.85609756097561,leak_smote,acc,
+HCC,L1,75.24341463414635,leak_smote,acc,
+HCC,NoFS,73.9190243902439,leak_smote,acc,
+HCC,RF,72.01317073170732,leak_smote,acc,
+HCC,SFS-SVM,66.5619512195122,leak_smote,acc,
+HCC,bPSO-kNN,72.24536585365854,leak_smote,acc,
+HCC,mRMR,69.95121951219512,leak_smote,acc,
+Hepatitis,IG,84.72620408163264,leak_smote,acc,
+Hepatitis,L1,85.20097959183673,leak_smote,acc,
+Hepatitis,NoFS,85.37991836734695,leak_smote,acc,
+Hepatitis,RF,84.07836734693878,leak_smote,acc,
+Hepatitis,SFS-SVM,78.02514285714285,leak_smote,acc,
+Hepatitis,bPSO-kNN,82.23412244897959,leak_smote,acc,
+Hepatitis,mRMR,82.55020408163266,leak_smote,acc,
+ILPD,IG,71.68172570521608,leak_smote,acc,
+ILPD,L1,71.30602409638554,leak_smote,acc,
+ILPD,NoFS,71.45005410865016,leak_smote,acc,
+ILPD,RF,72.2485534954188,leak_smote,acc,
+ILPD,SFS-SVM,69.85643171488348,leak_smote,acc,
+ILPD,bPSO-kNN,71.25278118461871,leak_smote,acc,
+ILPD,mRMR,69.85917321982541,leak_smote,acc,
+Statlog Heart,IG,84.05333333333333,leak_smote,acc,
+Statlog Heart,L1,84.14666666666666,leak_smote,acc,
+Statlog Heart,NoFS,84.04,leak_smote,acc,
+Statlog Heart,RF,83.6,leak_smote,acc,
+Statlog Heart,SFS-SVM,77.65333333333334,leak_smote,acc,
+Statlog Heart,bPSO-kNN,82.04,leak_smote,acc,
+Statlog Heart,mRMR,83.4,leak_smote,acc,
+Vertebral Col.,IG,82.6,leak_smote,acc,
+Vertebral Col.,L1,83.26666666666667,leak_smote,acc,
+Vertebral Col.,NoFS,82.6,leak_smote,acc,
+Vertebral Col.,RF,81.41904761904762,leak_smote,acc,
+Vertebral Col.,SFS-SVM,81.70476190476191,leak_smote,acc,
+Vertebral Col.,bPSO-kNN,83.3047619047619,leak_smote,acc,
+Vertebral Col.,mRMR,82.53333333333333,leak_smote,acc,
+WDBC,IG,96.22881906825569,leak_smote,acc,
+WDBC,L1,96.41367083620605,leak_smote,acc,
+WDBC,NoFS,96.2512754850783,leak_smote,acc,
+WDBC,RF,94.35150201910766,leak_smote,acc,
+WDBC,SFS-SVM,95.84804491283364,leak_smote,acc,
+WDBC,bPSO-kNN,96.32408155225056,leak_smote,acc,
+WDBC,mRMR,96.46441445878065,leak_smote,acc,
+Cleveland,IG,,leak_smote,bacc,82.80189393939393
+Cleveland,L1,,leak_smote,bacc,82.35795454545455
+Cleveland,NoFS,,leak_smote,bacc,82.50378787878788
+Cleveland,RF,,leak_smote,bacc,81.71477272727273
+Cleveland,SFS-SVM,,leak_smote,bacc,76.52196969696969
+Cleveland,bPSO-kNN,,leak_smote,bacc,79.19583333333334
+Cleveland,mRMR,,leak_smote,bacc,81.5965909090909
+HCC,IG,,leak_smote,bacc,71.8704761904762
+HCC,L1,,leak_smote,bacc,75.2695238095238
+HCC,NoFS,,leak_smote,bacc,73.92571428571428
+HCC,RF,,leak_smote,bacc,72.0352380952381
+HCC,SFS-SVM,,leak_smote,bacc,66.57142857142857
+HCC,bPSO-kNN,,leak_smote,bacc,72.26666666666667
+HCC,mRMR,,leak_smote,bacc,69.92571428571429
+Hepatitis,IG,,leak_smote,bacc,84.696
+Hepatitis,L1,,leak_smote,bacc,85.168
+Hepatitis,NoFS,,leak_smote,bacc,85.35
+Hepatitis,RF,,leak_smote,bacc,84.058
+Hepatitis,SFS-SVM,,leak_smote,bacc,78.01866666666666
+Hepatitis,bPSO-kNN,,leak_smote,bacc,82.25466666666667
+Hepatitis,mRMR,,leak_smote,bacc,82.52933333333334
+ILPD,IG,,leak_smote,bacc,71.68106712564544
+ILPD,L1,,leak_smote,bacc,71.30458978772232
+ILPD,NoFS,,leak_smote,bacc,71.44836488812392
+ILPD,RF,,leak_smote,bacc,72.2473321858864
+ILPD,SFS-SVM,,leak_smote,bacc,69.85616752725187
+ILPD,bPSO-kNN,,leak_smote,bacc,71.25152036718302
+ILPD,mRMR,,leak_smote,bacc,69.85788869764774
+Statlog Heart,IG,,leak_smote,bacc,84.05333333333334
+Statlog Heart,L1,,leak_smote,bacc,84.14666666666666
+Statlog Heart,NoFS,,leak_smote,bacc,84.04
+Statlog Heart,RF,,leak_smote,bacc,83.60000000000001
+Statlog Heart,SFS-SVM,,leak_smote,bacc,77.65333333333334
+Statlog Heart,bPSO-kNN,,leak_smote,bacc,82.04
+Statlog Heart,mRMR,,leak_smote,bacc,83.4
+Vertebral Col.,IG,,leak_smote,bacc,82.6
+Vertebral Col.,L1,,leak_smote,bacc,83.26666666666667
+Vertebral Col.,NoFS,,leak_smote,bacc,82.6
+Vertebral Col.,RF,,leak_smote,bacc,81.41904761904762
+Vertebral Col.,SFS-SVM,,leak_smote,bacc,81.70476190476191
+Vertebral Col.,bPSO-kNN,,leak_smote,bacc,83.3047619047619
+Vertebral Col.,mRMR,,leak_smote,bacc,82.53333333333333
+WDBC,IG,,leak_smote,bacc,96.22871674491392
+WDBC,L1,,leak_smote,bacc,96.41338028169014
+WDBC,NoFS,,leak_smote,bacc,96.25156494522692
+WDBC,RF,,leak_smote,bacc,94.35234741784038
+WDBC,SFS-SVM,,leak_smote,bacc,95.84921752738654
+WDBC,bPSO-kNN,,leak_smote,bacc,96.32363067292646
+WDBC,mRMR,,leak_smote,bacc,96.46384976525822
+Cleveland,IG,82.97305361305361,leak_all,acc,
+Cleveland,L1,82.49585081585082,leak_all,acc,
+Cleveland,NoFS,82.49585081585082,leak_all,acc,
+Cleveland,RF,81.85417249417249,leak_all,acc,
+Cleveland,SFS-SVM,82.82909090909091,leak_all,acc,
+Cleveland,bPSO-kNN,81.55804195804195,leak_all,acc,
+Cleveland,mRMR,81.89799533799534,leak_all,acc,
+HCC,IG,72.70243902439024,leak_all,acc,
+HCC,L1,75.89170731707317,leak_all,acc,
+HCC,NoFS,73.9190243902439,leak_all,acc,
+HCC,RF,72.93268292682927,leak_all,acc,
+HCC,SFS-SVM,69.4580487804878,leak_all,acc,
+HCC,bPSO-kNN,72.08048780487805,leak_all,acc,
+HCC,mRMR,71.59512195121951,leak_all,acc,
+Hepatitis,IG,84.07379591836734,leak_all,acc,
+Hepatitis,L1,85.31395918367348,leak_all,acc,
+Hepatitis,NoFS,85.37991836734695,leak_all,acc,
+Hepatitis,RF,84.50089795918367,leak_all,acc,
+Hepatitis,SFS-SVM,83.63167346938775,leak_all,acc,
+Hepatitis,bPSO-kNN,82.6625306122449,leak_all,acc,
+Hepatitis,mRMR,83.72179591836735,leak_all,acc,
+ILPD,IG,70.89863646201573,leak_all,acc,
+ILPD,L1,71.45005410865016,leak_all,acc,
+ILPD,NoFS,71.45005410865016,leak_all,acc,
+ILPD,RF,72.2485534954188,leak_all,acc,
+ILPD,SFS-SVM,69.44139672462305,leak_all,acc,
+ILPD,bPSO-kNN,70.11453719067889,leak_all,acc,
+ILPD,mRMR,69.2822451482577,leak_all,acc,
+Statlog Heart,IG,84.02666666666667,leak_all,acc,
+Statlog Heart,L1,84.29333333333334,leak_all,acc,
+Statlog Heart,NoFS,84.04,leak_all,acc,
+Statlog Heart,RF,83.45333333333333,leak_all,acc,
+Statlog Heart,SFS-SVM,84.26666666666667,leak_all,acc,
+Statlog Heart,bPSO-kNN,83.72,leak_all,acc,
+Statlog Heart,mRMR,83.6,leak_all,acc,
+Vertebral Col.,IG,82.6,leak_all,acc,
+Vertebral Col.,L1,83.22857142857143,leak_all,acc,
+Vertebral Col.,NoFS,82.6,leak_all,acc,
+Vertebral Col.,RF,82.23809523809524,leak_all,acc,
+Vertebral Col.,SFS-SVM,80.26666666666667,leak_all,acc,
+Vertebral Col.,bPSO-kNN,82.14285714285714,leak_all,acc,
+Vertebral Col.,mRMR,82.34285714285714,leak_all,acc,
+WDBC,IG,96.21203585147248,leak_all,acc,
+WDBC,L1,96.45310745592435,leak_all,acc,
+WDBC,NoFS,96.2512754850783,leak_all,acc,
+WDBC,RF,94.44093371417314,leak_all,acc,
+WDBC,SFS-SVM,95.97714961095242,leak_all,acc,
+WDBC,bPSO-kNN,96.61530582093962,leak_all,acc,
+WDBC,mRMR,96.45314685314685,leak_all,acc,
+Cleveland,IG,,leak_all,bacc,82.98409090909091
+Cleveland,L1,,leak_all,bacc,82.50378787878788
+Cleveland,NoFS,,leak_all,bacc,82.50378787878788
+Cleveland,RF,,leak_all,bacc,81.86098484848485
+Cleveland,SFS-SVM,,leak_all,bacc,82.83257575757575
+Cleveland,bPSO-kNN,,leak_all,bacc,81.56628787878788
+Cleveland,mRMR,,leak_all,bacc,81.91136363636363
+HCC,IG,,leak_all,bacc,72.69619047619048
+HCC,L1,,leak_all,bacc,75.90666666666667
+HCC,NoFS,,leak_all,bacc,73.92571428571428
+HCC,RF,,leak_all,bacc,72.94857142857143
+HCC,SFS-SVM,,leak_all,bacc,69.4447619047619
+HCC,bPSO-kNN,,leak_all,bacc,72.06095238095239
+HCC,mRMR,,leak_all,bacc,71.56380952380952
+Hepatitis,IG,,leak_all,bacc,84.05133333333333
+Hepatitis,L1,,leak_all,bacc,85.28866666666667
+Hepatitis,NoFS,,leak_all,bacc,85.35
+Hepatitis,RF,,leak_all,bacc,84.47266666666667
+Hepatitis,SFS-SVM,,leak_all,bacc,83.61466666666666
+Hepatitis,bPSO-kNN,,leak_all,bacc,82.63133333333333
+Hepatitis,mRMR,,leak_all,bacc,83.69800000000001
+ILPD,IG,,leak_all,bacc,70.89948364888124
+ILPD,L1,,leak_all,bacc,71.44836488812392
+ILPD,NoFS,,leak_all,bacc,71.44836488812392
+ILPD,RF,,leak_all,bacc,72.2473321858864
+ILPD,SFS-SVM,,leak_all,bacc,69.44027538726334
+ILPD,bPSO-kNN,,leak_all,bacc,70.11233505450373
+ILPD,mRMR,,leak_all,bacc,69.28014916810098
+Statlog Heart,IG,,leak_all,bacc,84.02666666666667
+Statlog Heart,L1,,leak_all,bacc,84.29333333333334
+Statlog Heart,NoFS,,leak_all,bacc,84.04
+Statlog Heart,RF,,leak_all,bacc,83.45333333333333
+Statlog Heart,SFS-SVM,,leak_all,bacc,84.26666666666667
+Statlog Heart,bPSO-kNN,,leak_all,bacc,83.72
+Statlog Heart,mRMR,,leak_all,bacc,83.60000000000001
+Vertebral Col.,IG,,leak_all,bacc,82.6
+Vertebral Col.,L1,,leak_all,bacc,83.22857142857143
+Vertebral Col.,NoFS,,leak_all,bacc,82.6
+Vertebral Col.,RF,,leak_all,bacc,82.23809523809524
+Vertebral Col.,SFS-SVM,,leak_all,bacc,80.26666666666667
+Vertebral Col.,bPSO-kNN,,leak_all,bacc,82.14285714285714
+Vertebral Col.,mRMR,,leak_all,bacc,82.34285714285714
+WDBC,IG,,leak_all,bacc,96.21189358372457
+WDBC,L1,,leak_all,bacc,96.45219092331769
+WDBC,NoFS,,leak_all,bacc,96.25156494522692
+WDBC,RF,,leak_all,bacc,94.44194053208138
+WDBC,SFS-SVM,,leak_all,bacc,95.97723004694836
+WDBC,bPSO-kNN,,leak_all,bacc,96.61439749608763
+WDBC,mRMR,,leak_all,bacc,96.45242566510173
+Cleveland,IG,82.82819672131147,nosmote,acc,
+Cleveland,L1,82.42054644808744,nosmote,acc,
+Cleveland,NoFS,82.78907103825136,nosmote,acc,
+Cleveland,RF,81.5383606557377,nosmote,acc,
+Cleveland,SFS-SVM,76.65661202185792,nosmote,acc,
+Cleveland,bPSO-kNN,80.24590163934427,nosmote,acc,
+Cleveland,mRMR,82.06469945355191,nosmote,acc,
+HCC,IG,68.60606060606061,nosmote,acc,
+HCC,L1,69.52727272727273,nosmote,acc,
+HCC,NoFS,69.11515151515151,nosmote,acc,
+HCC,RF,69.30909090909091,nosmote,acc,
+HCC,SFS-SVM,64.16969696969697,nosmote,acc,
+HCC,bPSO-kNN,66.69090909090909,nosmote,acc,
+HCC,mRMR,68.43636363636364,nosmote,acc,
+Hepatitis,IG,82.34838709677419,nosmote,acc,
+Hepatitis,L1,78.39999999999999,nosmote,acc,
+Hepatitis,NoFS,80.33548387096774,nosmote,acc,
+Hepatitis,RF,81.47096774193548,nosmote,acc,
+Hepatitis,SFS-SVM,80.02580645161291,nosmote,acc,
+Hepatitis,bPSO-kNN,77.75483870967741,nosmote,acc,
+Hepatitis,mRMR,75.63870967741936,nosmote,acc,
+ILPD,IG,67.62546419098143,nosmote,acc,
+ILPD,L1,68.02888299440023,nosmote,acc,
+ILPD,NoFS,66.81508989095197,nosmote,acc,
+ILPD,RF,66.84143825523137,nosmote,acc,
+ILPD,SFS-SVM,69.42322428529324,nosmote,acc,
+ILPD,bPSO-kNN,66.66283524904215,nosmote,acc,
+ILPD,mRMR,67.30822281167109,nosmote,acc,
+Statlog Heart,IG,82.47407407407407,nosmote,acc,
+Statlog Heart,L1,82.02962962962962,nosmote,acc,
+Statlog Heart,NoFS,82.26666666666667,nosmote,acc,
+Statlog Heart,RF,82.53333333333333,nosmote,acc,
+Statlog Heart,SFS-SVM,75.58518518518518,nosmote,acc,
+Statlog Heart,bPSO-kNN,80.74074074074075,nosmote,acc,
+Statlog Heart,mRMR,81.71851851851852,nosmote,acc,
+Vertebral Col.,IG,80.10322580645162,nosmote,acc,
+Vertebral Col.,L1,80.10322580645162,nosmote,acc,
+Vertebral Col.,NoFS,80.10322580645162,nosmote,acc,
+Vertebral Col.,RF,75.35483870967742,nosmote,acc,
+Vertebral Col.,SFS-SVM,76.25806451612902,nosmote,acc,
+Vertebral Col.,bPSO-kNN,77.84516129032258,nosmote,acc,
+Vertebral Col.,mRMR,79.44516129032257,nosmote,acc,
+WDBC,IG,95.97323396988045,nosmote,acc,
+WDBC,L1,95.65645086166745,nosmote,acc,
+WDBC,NoFS,96.0293122185996,nosmote,acc,
+WDBC,RF,94.21512187548517,nosmote,acc,
+WDBC,SFS-SVM,95.6063344201211,nosmote,acc,
+WDBC,bPSO-kNN,95.79667753454433,nosmote,acc,
+WDBC,mRMR,95.9314392175128,nosmote,acc,
+Cleveland,IG,,nosmote,bacc,82.52424843674844
+Cleveland,L1,,nosmote,bacc,82.04001322751323
+Cleveland,NoFS,,nosmote,bacc,82.40653559403559
+Cleveland,RF,,nosmote,bacc,81.16040764790765
+Cleveland,SFS-SVM,,nosmote,bacc,76.4263949013949
+Cleveland,bPSO-kNN,,nosmote,bacc,79.89146224146225
+Cleveland,mRMR,,nosmote,bacc,81.76289682539682
+HCC,IG,,nosmote,bacc,64.79941391941392
+HCC,L1,,nosmote,bacc,66.12600732600733
+HCC,NoFS,,nosmote,bacc,64.51553113553113
+HCC,RF,,nosmote,bacc,65.48065934065934
+HCC,SFS-SVM,,nosmote,bacc,59.382271062271066
+HCC,bPSO-kNN,,nosmote,bacc,62.91516483516484
+HCC,mRMR,,nosmote,bacc,64.24578754578755
+Hepatitis,IG,,nosmote,bacc,69.41761904761904
+Hepatitis,L1,,nosmote,bacc,69.50171428571429
+Hepatitis,NoFS,,nosmote,bacc,72.47838095238095
+Hepatitis,RF,,nosmote,bacc,66.63895238095238
+Hepatitis,SFS-SVM,,nosmote,bacc,64.27314285714286
+Hepatitis,bPSO-kNN,,nosmote,bacc,68.35038095238095
+Hepatitis,mRMR,,nosmote,bacc,68.176
+ILPD,IG,,nosmote,bacc,57.57212409607874
+ILPD,L1,,nosmote,bacc,55.45909719857275
+ILPD,NoFS,,nosmote,bacc,56.54269054828941
+ILPD,RF,,nosmote,bacc,56.921728779134874
+ILPD,SFS-SVM,,nosmote,bacc,51.75692932156433
+ILPD,bPSO-kNN,,nosmote,bacc,56.73610285297032
+ILPD,mRMR,,nosmote,bacc,56.880630543564635
+Statlog Heart,IG,,nosmote,bacc,82.00666666666666
+Statlog Heart,L1,,nosmote,bacc,81.55666666666667
+Statlog Heart,NoFS,,nosmote,bacc,81.79666666666667
+Statlog Heart,RF,,nosmote,bacc,82.04
+Statlog Heart,SFS-SVM,,nosmote,bacc,75.19
+Statlog Heart,bPSO-kNN,,nosmote,bacc,80.39333333333333
+Statlog Heart,mRMR,,nosmote,bacc,81.28
+Vertebral Col.,IG,,nosmote,bacc,76.79714285714286
+Vertebral Col.,L1,,nosmote,bacc,76.88095238095238
+Vertebral Col.,NoFS,,nosmote,bacc,76.79714285714286
+Vertebral Col.,RF,,nosmote,bacc,72.0247619047619
+Vertebral Col.,SFS-SVM,,nosmote,bacc,73.01619047619047
+Vertebral Col.,bPSO-kNN,,nosmote,bacc,74.15619047619047
+Vertebral Col.,mRMR,,nosmote,bacc,76.12285714285714
+WDBC,IG,,nosmote,bacc,95.32224041925974
+WDBC,L1,,nosmote,bacc,94.89122590842211
+WDBC,NoFS,,nosmote,bacc,95.3641370184934
+WDBC,RF,,nosmote,bacc,93.3930362536979
+WDBC,SFS-SVM,,nosmote,bacc,94.75286265395994
+WDBC,bPSO-kNN,,nosmote,bacc,95.05108870275919
+WDBC,mRMR,,nosmote,bacc,95.17724278487462
+Cleveland,IG,82.89508196721312,classw,acc,
+Cleveland,L1,81.97092896174863,classw,acc,
+Cleveland,NoFS,82.24699453551912,classw,acc,
+Cleveland,RF,81.55147540983606,classw,acc,
+Cleveland,SFS-SVM,76.52502732240437,classw,acc,
+Cleveland,bPSO-kNN,80.22010928961748,classw,acc,
+Cleveland,mRMR,81.9744262295082,classw,acc,
+HCC,IG,68.31515151515151,classw,acc,
+HCC,L1,68.8,classw,acc,
+HCC,NoFS,69.38181818181819,classw,acc,
+HCC,RF,68.87272727272727,classw,acc,
+HCC,SFS-SVM,63.951515151515146,classw,acc,
+HCC,bPSO-kNN,66.42424242424242,classw,acc,
+HCC,mRMR,68.43636363636364,classw,acc,
+Hepatitis,IG,80.02580645161291,classw,acc,
+Hepatitis,L1,75.97419354838709,classw,acc,
+Hepatitis,NoFS,77.83225806451613,classw,acc,
+Hepatitis,RF,78.3225806451613,classw,acc,
+Hepatitis,SFS-SVM,76.92903225806451,classw,acc,
+Hepatitis,bPSO-kNN,74.55483870967741,classw,acc,
+Hepatitis,mRMR,73.21290322580646,classw,acc,
+ILPD,IG,62.3992337164751,classw,acc,
+ILPD,L1,63.028647214854104,classw,acc,
+ILPD,NoFS,62.81597406424992,classw,acc,
+ILPD,RF,61.325965222516956,classw,acc,
+ILPD,SFS-SVM,60.231417624521065,classw,acc,
+ILPD,bPSO-kNN,60.604420866489825,classw,acc,
+ILPD,mRMR,61.68994989684645,classw,acc,
+Statlog Heart,IG,82.26666666666667,classw,acc,
+Statlog Heart,L1,81.88148148148149,classw,acc,
+Statlog Heart,NoFS,81.7925925925926,classw,acc,
+Statlog Heart,RF,82.16296296296296,classw,acc,
+Statlog Heart,SFS-SVM,75.39259259259259,classw,acc,
+Statlog Heart,bPSO-kNN,80.60740740740741,classw,acc,
+Statlog Heart,mRMR,81.03703703703704,classw,acc,
+Vertebral Col.,IG,79.30322580645162,classw,acc,
+Vertebral Col.,L1,79.61290322580645,classw,acc,
+Vertebral Col.,NoFS,79.30322580645162,classw,acc,
+Vertebral Col.,RF,76.91612903225807,classw,acc,
+Vertebral Col.,SFS-SVM,77.58709677419355,classw,acc,
+Vertebral Col.,bPSO-kNN,77.92258064516129,classw,acc,
+Vertebral Col.,mRMR,79.30322580645161,classw,acc,
+WDBC,IG,95.9734202763546,classw,acc,
+WDBC,L1,95.77605961807173,classw,acc,
+WDBC,NoFS,96.05719608756405,classw,acc,
+WDBC,RF,94.13041453190499,classw,acc,
+WDBC,SFS-SVM,95.78934947989443,classw,acc,
+WDBC,bPSO-kNN,95.88865083061637,classw,acc,
+WDBC,mRMR,96.0648346530042,classw,acc,
+Cleveland,IG,,classw,bacc,82.66587301587302
+Cleveland,L1,,classw,bacc,81.68306878306878
+Cleveland,NoFS,,classw,bacc,81.95125661375661
+Cleveland,RF,,classw,bacc,81.25297017797018
+Cleveland,SFS-SVM,,classw,bacc,76.40401635401635
+Cleveland,bPSO-kNN,,classw,bacc,79.96471861471862
+Cleveland,mRMR,,classw,bacc,81.76953463203463
+HCC,IG,,classw,bacc,66.32380952380953
+HCC,L1,,classw,bacc,67.043663003663
+HCC,NoFS,,classw,bacc,66.32542124542124
+HCC,RF,,classw,bacc,66.76424908424909
+HCC,SFS-SVM,,classw,bacc,61.35479853479854
+HCC,bPSO-kNN,,classw,bacc,64.65194139194139
+HCC,mRMR,,classw,bacc,65.78681318681319
+Hepatitis,IG,,classw,bacc,75.244
+Hepatitis,L1,,classw,bacc,73.33066666666667
+Hepatitis,NoFS,,classw,bacc,75.22123809523809
+Hepatitis,RF,,classw,bacc,71.99904761904762
+Hepatitis,SFS-SVM,,classw,bacc,65.37476190476191
+Hepatitis,bPSO-kNN,,classw,bacc,71.02771428571428
+Hepatitis,mRMR,,classw,bacc,73.08647619047619
+ILPD,IG,,classw,bacc,65.53182753933994
+ILPD,L1,,classw,bacc,63.12239607781777
+ILPD,NoFS,,classw,bacc,65.48689057222012
+ILPD,RF,,classw,bacc,64.2549492085991
+ILPD,SFS-SVM,,classw,bacc,56.63123233959521
+ILPD,bPSO-kNN,,classw,bacc,63.350547798527955
+ILPD,mRMR,,classw,bacc,63.314616142185244
+Statlog Heart,IG,,classw,bacc,81.96666666666667
+Statlog Heart,L1,,classw,bacc,81.58
+Statlog Heart,NoFS,,classw,bacc,81.51333333333334
+Statlog Heart,RF,,classw,bacc,81.84
+Statlog Heart,SFS-SVM,,classw,bacc,75.10666666666667
+Statlog Heart,bPSO-kNN,,classw,bacc,80.43666666666667
+Statlog Heart,mRMR,,classw,bacc,80.75666666666666
+Vertebral Col.,IG,,classw,bacc,80.11428571428571
+Vertebral Col.,L1,,classw,bacc,80.43714285714286
+Vertebral Col.,NoFS,,classw,bacc,80.11428571428571
+Vertebral Col.,RF,,classw,bacc,78.80285714285715
+Vertebral Col.,SFS-SVM,,classw,bacc,79.29809523809524
+Vertebral Col.,bPSO-kNN,,classw,bacc,79.28380952380952
+Vertebral Col.,mRMR,,classw,bacc,80.79523809523809
+WDBC,IG,,classw,bacc,95.55580667467336
+WDBC,L1,,classw,bacc,95.26252268130749
+WDBC,NoFS,,classw,bacc,95.62990189197198
+WDBC,RF,,classw,bacc,93.81574667644108
+WDBC,SFS-SVM,,classw,bacc,95.26680470419416
+WDBC,bPSO-kNN,,classw,bacc,95.43372768913221
+WDBC,mRMR,,classw,bacc,95.58499212328233
+Cleveland,IG,82.59256830601093,smotenc,acc,
+Cleveland,L1,82.06338797814207,smotenc,acc,
+Cleveland,NoFS,82.41989071038252,smotenc,acc,
+Cleveland,RF,81.4583606557377,smotenc,acc,
+Cleveland,SFS-SVM,76.44284153005465,smotenc,acc,
+Cleveland,bPSO-kNN,79.99322404371584,smotenc,acc,
+Cleveland,mRMR,81.94775956284153,smotenc,acc,
+HCC,IG,68.04848484848485,smotenc,acc,
+HCC,L1,66.88484848484849,smotenc,acc,
+HCC,NoFS,68.04848484848485,smotenc,acc,
+HCC,RF,69.47878787878788,smotenc,acc,
+HCC,SFS-SVM,64.0,smotenc,acc,
+HCC,bPSO-kNN,65.33333333333333,smotenc,acc,
+HCC,mRMR,66.15757575757576,smotenc,acc,
+Hepatitis,IG,81.39354838709677,smotenc,acc,
+Hepatitis,L1,79.69032258064516,smotenc,acc,
+Hepatitis,NoFS,81.47096774193548,smotenc,acc,
+Hepatitis,RF,76.20645161290322,smotenc,acc,
+Hepatitis,SFS-SVM,76.98064516129033,smotenc,acc,
+Hepatitis,bPSO-kNN,78.3741935483871,smotenc,acc,
+Hepatitis,mRMR,76.23225806451613,smotenc,acc,
+ILPD,IG,62.672679045092835,smotenc,acc,
+ILPD,L1,61.90250515767758,smotenc,acc,
+ILPD,NoFS,61.811494252873565,smotenc,acc,
+ILPD,RF,61.84084880636605,smotenc,acc,
+ILPD,SFS-SVM,59.620218096080166,smotenc,acc,
+ILPD,bPSO-kNN,60.728087238432074,smotenc,acc,
+ILPD,mRMR,60.51735926908341,smotenc,acc,
+Statlog Heart,IG,82.19259259259259,smotenc,acc,
+Statlog Heart,L1,81.83703703703704,smotenc,acc,
+Statlog Heart,NoFS,82.01481481481481,smotenc,acc,
+Statlog Heart,RF,82.31111111111112,smotenc,acc,
+Statlog Heart,SFS-SVM,75.33333333333333,smotenc,acc,
+Statlog Heart,bPSO-kNN,80.4888888888889,smotenc,acc,
+Statlog Heart,mRMR,81.22962962962963,smotenc,acc,
+Vertebral Col.,IG,78.94193548387096,smotenc,acc,
+Vertebral Col.,L1,79.65161290322581,smotenc,acc,
+Vertebral Col.,NoFS,78.94193548387096,smotenc,acc,
+Vertebral Col.,RF,77.1483870967742,smotenc,acc,
+Vertebral Col.,SFS-SVM,77.78064516129032,smotenc,acc,
+Vertebral Col.,bPSO-kNN,78.23225806451613,smotenc,acc,
+Vertebral Col.,mRMR,79.01935483870967,smotenc,acc,
+WDBC,IG,96.0361434559851,smotenc,acc,
+WDBC,L1,95.73345753764943,smotenc,acc,
+WDBC,NoFS,96.0922838068623,smotenc,acc,
+WDBC,RF,94.04645241422139,smotenc,acc,
+WDBC,SFS-SVM,95.91603788231642,smotenc,acc,
+WDBC,bPSO-kNN,95.85374941779227,smotenc,acc,
+WDBC,mRMR,96.02999534233814,smotenc,acc,
+Cleveland,IG,,smotenc,bacc,82.35595238095237
+Cleveland,L1,,smotenc,bacc,81.77058080808081
+Cleveland,NoFS,,smotenc,bacc,82.12841510341511
+Cleveland,RF,,smotenc,bacc,81.14163660413661
+Cleveland,SFS-SVM,,smotenc,bacc,76.33547378547378
+Cleveland,bPSO-kNN,,smotenc,bacc,79.72598003848003
+Cleveland,mRMR,,smotenc,bacc,81.74734848484849
+HCC,IG,,smotenc,bacc,66.81311355311355
+HCC,L1,,smotenc,bacc,65.42761904761905
+HCC,NoFS,,smotenc,bacc,65.62212454212454
+HCC,RF,,smotenc,bacc,68.33985347985347
+HCC,SFS-SVM,,smotenc,bacc,61.988717948717955
+HCC,bPSO-kNN,,smotenc,bacc,64.12271062271063
+HCC,mRMR,,smotenc,bacc,63.62615384615384
+Hepatitis,IG,,smotenc,bacc,75.50980952380952
+Hepatitis,L1,,smotenc,bacc,74.6175238095238
+Hepatitis,NoFS,,smotenc,bacc,75.09219047619048
+Hepatitis,RF,,smotenc,bacc,71.08409523809524
+Hepatitis,SFS-SVM,,smotenc,bacc,66.31190476190476
+Hepatitis,bPSO-kNN,,smotenc,bacc,72.2935238095238
+Hepatitis,mRMR,,smotenc,bacc,73.27904761904762
+ILPD,IG,,smotenc,bacc,67.1332563255313
+ILPD,L1,,smotenc,bacc,62.80952472993578
+ILPD,NoFS,,smotenc,bacc,64.90309411826067
+ILPD,RF,,smotenc,bacc,66.21145268622236
+ILPD,SFS-SVM,,smotenc,bacc,57.1190289040041
+ILPD,bPSO-kNN,,smotenc,bacc,64.92356960308767
+ILPD,mRMR,,smotenc,bacc,64.11314655106293
+Statlog Heart,IG,,smotenc,bacc,81.89
+Statlog Heart,L1,,smotenc,bacc,81.5
+Statlog Heart,NoFS,,smotenc,bacc,81.71666666666667
+Statlog Heart,RF,,smotenc,bacc,81.96000000000001
+Statlog Heart,SFS-SVM,,smotenc,bacc,75.08
+Statlog Heart,bPSO-kNN,,smotenc,bacc,80.30666666666667
+Statlog Heart,mRMR,,smotenc,bacc,80.92666666666666
+Vertebral Col.,IG,,smotenc,bacc,80.27714285714285
+Vertebral Col.,L1,,smotenc,bacc,80.96857142857142
+Vertebral Col.,NoFS,,smotenc,bacc,80.27714285714285
+Vertebral Col.,RF,,smotenc,bacc,79.69714285714286
+Vertebral Col.,SFS-SVM,,smotenc,bacc,80.12190476190476
+Vertebral Col.,bPSO-kNN,,smotenc,bacc,80.06761904761905
+Vertebral Col.,mRMR,,smotenc,bacc,80.86857142857143
+WDBC,IG,,smotenc,bacc,95.66161698875423
+WDBC,L1,,smotenc,bacc,95.29655166138953
+WDBC,NoFS,,smotenc,bacc,95.72994920426954
+WDBC,RF,,smotenc,bacc,93.79358372456964
+WDBC,SFS-SVM,,smotenc,bacc,95.446554520924
+WDBC,bPSO-kNN,,smotenc,bacc,95.47547533261584
+WDBC,mRMR,,smotenc,bacc,95.60734146480952
+Cleveland,IG,82.64459016393442,nested,acc,
+Cleveland,L1,82.25748633879782,nested,acc,
+Cleveland,NoFS,82.22054644808743,nested,acc,
+Cleveland,RF,81.36437158469946,nested,acc,
+Cleveland,SFS-SVM,76.74732240437159,nested,acc,
+Cleveland,bPSO-kNN,80.2207650273224,nested,acc,
+Cleveland,mRMR,81.93398907103825,nested,acc,
+HCC,IG,68.53333333333333,nested,acc,
+HCC,L1,68.2909090909091,nested,acc,
+HCC,NoFS,68.48484848484848,nested,acc,
+HCC,RF,69.6,nested,acc,
+HCC,SFS-SVM,64.38787878787879,nested,acc,
+HCC,bPSO-kNN,66.23030303030303,nested,acc,
+HCC,mRMR,67.7090909090909,nested,acc,
+Hepatitis,IG,79.2516129032258,nested,acc,
+Hepatitis,L1,77.36774193548386,nested,acc,
+Hepatitis,NoFS,79.12258064516129,nested,acc,
+Hepatitis,RF,76.15483870967742,nested,acc,
+Hepatitis,SFS-SVM,76.28387096774193,nested,acc,
+Hepatitis,bPSO-kNN,76.41290322580645,nested,acc,
+Hepatitis,mRMR,77.18709677419355,nested,acc,
+ILPD,IG,62.656940760389034,nested,acc,
+ILPD,L1,62.121072796934875,nested,acc,
+ILPD,NoFS,61.27686413203654,nested,acc,
+ILPD,RF,62.61609195402299,nested,acc,
+ILPD,SFS-SVM,59.30344827586207,nested,acc,
+ILPD,bPSO-kNN,61.407544945475976,nested,acc,
+ILPD,mRMR,60.77088122605364,nested,acc,
+Statlog Heart,IG,82.08888888888889,nested,acc,
+Statlog Heart,L1,81.85185185185185,nested,acc,
+Statlog Heart,NoFS,81.92592592592592,nested,acc,
+Statlog Heart,RF,81.94074074074074,nested,acc,
+Statlog Heart,SFS-SVM,75.27407407407408,nested,acc,
+Statlog Heart,bPSO-kNN,80.62222222222222,nested,acc,
+Statlog Heart,mRMR,81.0962962962963,nested,acc,
+Vertebral Col.,IG,80.64516129032258,nested,acc,
+Vertebral Col.,L1,80.63225806451612,nested,acc,
+Vertebral Col.,NoFS,80.64516129032258,nested,acc,
+Vertebral Col.,RF,77.74193548387096,nested,acc,
+Vertebral Col.,SFS-SVM,78.46451612903226,nested,acc,
+Vertebral Col.,bPSO-kNN,79.38064516129032,nested,acc,
+Vertebral Col.,mRMR,79.56129032258065,nested,acc,
+WDBC,IG,96.12035398230088,nested,acc,
+WDBC,L1,95.83921751280857,nested,acc,
+WDBC,NoFS,96.070796460177,nested,acc,
+WDBC,RF,94.34888992392486,nested,acc,
+WDBC,SFS-SVM,95.87380841484242,nested,acc,
+WDBC,bPSO-kNN,95.92373854991462,nested,acc,
+WDBC,mRMR,96.00136624747711,nested,acc,
+Cleveland,IG,,nested,bacc,82.42934704184704
+Cleveland,L1,,nested,bacc,82.01973905723906
+Cleveland,NoFS,,nested,bacc,81.9779761904762
+Cleveland,RF,,nested,bacc,81.10774410774411
+Cleveland,SFS-SVM,,nested,bacc,76.6470658970659
+Cleveland,bPSO-kNN,,nested,bacc,79.97314814814814
+Cleveland,mRMR,,nested,bacc,81.7568722943723
+HCC,IG,,nested,bacc,67.42241758241758
+HCC,L1,,nested,bacc,67.09245421245421
+HCC,NoFS,,nested,bacc,66.42827838827839
+HCC,RF,,nested,bacc,68.74080586080586
+HCC,SFS-SVM,,nested,bacc,62.484542124542116
+HCC,bPSO-kNN,,nested,bacc,65.06717948717949
+HCC,mRMR,,nested,bacc,65.73736263736264
+Hepatitis,IG,,nested,bacc,77.07533333333333
+Hepatitis,L1,,nested,bacc,75.23752380952381
+Hepatitis,NoFS,,nested,bacc,76.55142857142857
+Hepatitis,RF,,nested,bacc,72.49495238095238
+Hepatitis,SFS-SVM,,nested,bacc,65.95419047619048
+Hepatitis,bPSO-kNN,,nested,bacc,73.09390476190477
+Hepatitis,mRMR,,nested,bacc,76.07085714285714
+ILPD,IG,,nested,bacc,67.35588618799108
+ILPD,L1,,nested,bacc,63.95145655195266
+ILPD,NoFS,,nested,bacc,65.85529344267827
+ILPD,RF,,nested,bacc,67.17448219156228
+ILPD,SFS-SVM,,nested,bacc,57.06067631872026
+ILPD,bPSO-kNN,,nested,bacc,65.82164931690092
+ILPD,mRMR,,nested,bacc,64.95795558091801
+Statlog Heart,IG,,nested,bacc,81.83666666666667
+Statlog Heart,L1,,nested,bacc,81.60666666666667
+Statlog Heart,NoFS,,nested,bacc,81.70333333333333
+Statlog Heart,RF,,nested,bacc,81.66
+Statlog Heart,SFS-SVM,,nested,bacc,75.04666666666667
+Statlog Heart,bPSO-kNN,,nested,bacc,80.48333333333333
+Statlog Heart,mRMR,,nested,bacc,80.88
+Vertebral Col.,IG,,nested,bacc,81.84857142857143
+Vertebral Col.,L1,,nested,bacc,81.86
+Vertebral Col.,NoFS,,nested,bacc,81.84857142857143
+Vertebral Col.,RF,,nested,bacc,80.72190476190477
+Vertebral Col.,SFS-SVM,,nested,bacc,81.40190476190476
+Vertebral Col.,bPSO-kNN,,nested,bacc,81.26095238095238
+Vertebral Col.,mRMR,,nested,bacc,81.52
+WDBC,IG,,nested,bacc,95.80489942237404
+WDBC,L1,,nested,bacc,95.41140954252647
+WDBC,NoFS,,nested,bacc,95.73094744175648
+WDBC,RF,,nested,bacc,94.16019424037766
+WDBC,SFS-SVM,,nested,bacc,95.45638923983175
+WDBC,bPSO-kNN,,nested,bacc,95.57754251607838
+WDBC,mRMR,,nested,bacc,95.62237741695652
